@@ -1,0 +1,1001 @@
+EmployeeID,EmployeeNumber,Age,Attrition,Department,JobRole,MonthlyIncome,JobSatisfaction,EnvironmentSatisfaction,RelationshipSatisfaction,OverTime,YearsAtCompany,DistanceFromHome,JobLevel,MaritalStatus,BusinessTravel,EducationField,EmployeeCount,StandardHours,Over18
+EMP0001,1,56.0,No,Sales,Manager,17624,3,3,2,No,35,8,5,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0002,2,47.0,No,Research & Development,Healthcare Representative,6909,3,1,1,No,9,28,2,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0003,3,20.0,No,Sales,Manager,11266,1,4,3,No,0,26,4,Married,Travel_Rarely,Other,1,80,Y
+EMP0004,4,24.0,No,Research & Development,Manufacturing Director,16255,2,4,3,Yes,3,22,5,Divorced,Travel_Frequently,Other,1,80,Y
+EMP0005,5,27.0,No,Sales,Sales Representative,9744,1,2,1,No,7,13,3,Divorced,Travel_Frequently,Medical,1,80,Y
+EMP0006,6,58.0,Yes,Research & Development,Manager,14862,3,3,2,Yes,16,8,4,Divorced,Travel_Frequently,Marketing,1,80,Y
+EMP0007,7,56.0,No,Sales,Manager,16679,3,1,3,No,34,12,5,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0008,8,31.0,No,Sales,Sales Executive,3416,2,1,4,Yes,11,13,1,Divorced,Travel_Frequently,Marketing,1,80,Y
+EMP0009,9,49.0,No,Sales,Sales Executive,4298,3,2,4,No,18,22,1,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0010,10,23.0,Yes,Research & Development,Healthcare Representative,7071,4,3,2,No,1,1,2,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0011,11,30.0,No,Sales,Manager,13034,3,2,2,No,10,22,4,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0012,12,29.0,No,Research & Development,Laboratory Technician,4186,2,1,3,No,5,23,1,Single,Travel_Rarely,Other,1,80,Y
+EMP0013,13,43.0,No,Human Resources,Manager,13712,4,2,4,No,19,2,4,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0014,14,50.0,No,Research & Development,Manufacturing Director,13972,4,3,2,No,30,19,4,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0015,15,56.0,Yes,Sales,Sales Executive,5876,2,4,4,Yes,15,26,1,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0016,16,29.0,No,Research & Development,Manufacturing Director,12806,3,4,4,No,7,1,4,Divorced,Non-Travel,Technical Degree,1,80,Y
+EMP0017,17,57.0,Yes,Research & Development,Manufacturing Director,14446,3,1,2,No,34,16,4,Single,Travel_Rarely,Other,1,80,Y
+EMP0018,18,31.0,No,Research & Development,Healthcare Representative,7065,4,3,3,Yes,2,22,2,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0019,19,25.0,No,Research & Development,Laboratory Technician,3982,3,3,2,No,2,4,1,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0020,20,47.0,Yes,Human Resources,Human Resources,8365,1,4,3,No,2,28,2,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0021,21,50.0,No,Research & Development,Laboratory Technician,5358,4,4,1,Yes,14,22,1,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0022,22,34.0,No,Sales,Sales Executive,3999,3,2,3,Yes,7,13,1,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0023,23,37.0,No,Research & Development,Research Director,15921,4,1,3,No,16,20,5,Married,Travel_Rarely,Medical,1,80,Y
+EMP0024,24,54.0,No,Research & Development,Manager,14443,3,1,1,No,34,23,4,Single,Non-Travel,Technical Degree,1,80,Y
+EMP0025,25,36.0,Yes,Sales,Manager,12981,1,1,4,No,8,12,4,Single,Travel_Rarely,Other,1,80,Y
+EMP0026,26,51.0,No,Research & Development,Research Director,16137,4,3,3,No,4,22,5,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0027,27,54.0,Yes,Research & Development,Manager,13892,1,3,4,Yes,15,26,4,Single,Travel_Rarely,Medical,1,80,Y
+EMP0028,28,47.0,No,Research & Development,Laboratory Technician,5310,4,2,1,No,0,24,1,Single,Travel_Rarely,Other,1,80,Y
+EMP0029,29,19.0,No,Research & Development,Manufacturing Director,15981,3,3,3,No,0,5,5,Divorced,Travel_Frequently,Technical Degree,1,80,Y
+EMP0030,30,60.0,No,Research & Development,Manager,14425,1,1,3,Yes,7,29,4,Married,Travel_Rarely,Medical,1,80,Y
+EMP0031,31,58.0,No,Research & Development,Laboratory Technician,5516,4,1,3,No,35,10,1,Single,Travel_Rarely,Other,1,80,Y
+EMP0032,32,52.0,No,Research & Development,Laboratory Technician,3795,3,4,4,No,12,23,1,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0033,33,37.0,No,Sales,Sales Representative,6992,3,1,4,Yes,6,28,2,Divorced,Non-Travel,Human Resources,1,80,Y
+EMP0034,34,33.0,No,Research & Development,Manufacturing Director,15697,3,4,4,No,12,21,5,Married,Travel_Rarely,Medical,1,80,Y
+EMP0035,35,22.0,No,Sales,Sales Executive,2857,4,3,4,No,1,7,1,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0036,36,44.0,No,Sales,Sales Executive,4745,4,3,3,No,6,25,1,Married,Travel_Frequently,Other,1,80,Y
+EMP0037,37,56.0,No,Research & Development,Laboratory Technician,5049,3,1,3,Yes,27,8,1,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0038,38,30.0,Yes,Research & Development,Research Scientist,3992,1,3,3,No,4,16,1,Single,Non-Travel,Human Resources,1,80,Y
+EMP0039,39,52.0,No,Sales,Sales Executive,4956,2,2,4,No,2,16,1,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0040,40,25.0,No,Research & Development,Healthcare Representative,6495,2,3,3,No,3,5,2,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0041,41,50.0,No,Research & Development,Manager,16524,2,1,4,No,4,15,5,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0042,42,22.0,No,Research & Development,Research Scientist,2345,4,2,3,No,1,27,1,Single,Travel_Frequently,Marketing,1,80,Y
+EMP0043,43,52.0,No,Research & Development,Manager,13217,3,3,4,No,22,5,4,Single,Travel_Frequently,Other,1,80,Y
+EMP0044,44,38.0,No,Research & Development,Research Director,12684,3,2,3,No,7,7,4,Married,Travel_Rarely,Medical,1,80,Y
+EMP0045,45,29.0,Yes,Sales,Sales Executive,3312,3,2,1,No,4,14,1,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0046,46,51.0,No,Research & Development,Laboratory Technician,5008,3,4,3,No,23,15,1,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0047,47,22.0,No,Sales,Sales Representative,9553,4,1,1,No,1,13,3,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0048,48,40.0,No,Research & Development,Manufacturing Director,13643,2,3,3,No,17,29,4,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0049,49,45.0,No,Research & Development,Research Director,13886,3,3,4,Yes,25,13,4,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0050,50,39.0,No,Research & Development,Research Director,12097,1,2,4,No,19,15,4,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0051,51,41.0,No,Sales,Sales Representative,7485,2,3,4,No,12,18,2,Married,Travel_Rarely,Medical,1,80,Y
+EMP0052,52,42.0,No,Sales,Sales Representative,7496,2,3,2,No,19,25,2,Married,Travel_Frequently,Technical Degree,1,80,Y
+EMP0053,53,53.0,No,Research & Development,Laboratory Technician,5709,3,2,2,No,25,2,1,Divorced,Non-Travel,Marketing,1,80,Y
+EMP0054,54,50.0,Yes,Research & Development,Manager,14126,3,4,2,No,23,23,4,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0055,55,54.0,No,Human Resources,Human Resources,7267,4,4,4,Yes,1,15,2,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0056,56,23.0,No,Human Resources,Manager,11474,4,3,4,No,1,5,4,Divorced,Non-Travel,Human Resources,1,80,Y
+EMP0057,57,20.0,No,Research & Development,Laboratory Technician,2360,1,4,3,No,0,1,1,Single,Travel_Frequently,Other,1,80,Y
+EMP0058,58,41.0,No,Research & Development,Manufacturing Director,13990,4,4,3,No,10,9,4,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0059,59,39.0,No,Research & Development,Manager,12922,4,4,4,Yes,18,27,4,Married,Non-Travel,Human Resources,1,80,Y
+EMP0060,60,59.0,No,Research & Development,Research Director,17710,3,4,3,Yes,32,15,5,Married,Travel_Rarely,Medical,1,80,Y
+EMP0061,61,56.0,No,Research & Development,Research Director,14102,3,2,4,No,29,7,4,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0062,62,54.0,No,Sales,Sales Executive,4397,4,3,4,Yes,12,15,1,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0063,63,46.0,No,Research & Development,Manager,13243,4,1,3,No,25,11,4,Single,Travel_Frequently,Marketing,1,80,Y
+EMP0064,64,57.0,No,Research & Development,Laboratory Technician,7345,4,2,2,Yes,11,12,2,Single,Non-Travel,Technical Degree,1,80,Y
+EMP0065,65,59.0,Yes,Sales,Manager,17063,1,1,4,No,0,14,5,Single,Travel_Rarely,Other,1,80,Y
+EMP0066,66,40.0,No,Sales,Manager,12470,3,3,1,No,19,25,4,Married,Travel_Rarely,Other,1,80,Y
+EMP0067,67,42.0,Yes,Sales,Sales Representative,7433,3,4,3,Yes,18,22,2,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0068,68,50.0,No,Research & Development,Manufacturing Director,15755,2,3,4,No,19,22,5,Divorced,Non-Travel,Human Resources,1,80,Y
+EMP0069,69,18.0,No,Research & Development,Research Director,15914,4,3,3,No,0,29,5,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0070,70,19.0,Yes,Research & Development,Research Scientist,3751,4,1,3,Yes,0,3,1,Married,Travel_Frequently,Medical,1,80,Y
+EMP0071,71,50.0,Yes,Research & Development,Healthcare Representative,11014,3,1,2,Yes,26,29,3,Single,Travel_Frequently,Human Resources,1,80,Y
+EMP0072,72,50.0,No,Research & Development,Laboratory Technician,7711,4,4,4,No,4,22,2,Married,Travel_Rarely,Other,1,80,Y
+EMP0073,73,24.0,No,Research & Development,Research Scientist,2446,2,4,3,No,0,15,1,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0074,74,40.0,No,Research & Development,Healthcare Representative,7033,4,3,4,Yes,11,24,2,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0075,75,40.0,Yes,Sales,Sales Executive,4332,2,3,3,Yes,10,14,1,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0076,76,40.0,No,Sales,Sales Representative,10976,4,3,1,No,5,26,3,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0077,77,44.0,No,Sales,Sales Representative,9909,3,3,2,No,20,28,3,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0078,78,60.0,No,Research & Development,Manager,16893,1,4,3,No,38,8,5,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0079,79,39.0,Yes,Sales,Sales Executive,3800,2,3,1,No,12,11,1,Single,Travel_Frequently,Medical,1,80,Y
+EMP0080,80,26.0,Yes,Research & Development,Research Scientist,3338,3,3,1,Yes,3,12,1,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0081,81,54.0,No,Research & Development,Manufacturing Director,16840,4,3,2,No,23,19,5,Single,Travel_Rarely,Other,1,80,Y
+EMP0082,82,23.0,No,Human Resources,Manager,12928,3,1,3,Yes,3,7,4,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0083,83,24.0,No,Research & Development,Manager,15182,4,4,4,No,3,7,5,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0084,84,31.0,No,Research & Development,Manufacturing Director,13486,1,3,3,No,11,7,4,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0085,85,50.0,No,Sales,Sales Representative,11073,1,4,1,No,12,18,3,Divorced,Non-Travel,Marketing,1,80,Y
+EMP0086,86,46.0,No,Research & Development,Healthcare Representative,7863,2,3,2,No,19,5,2,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0087,87,47.0,No,Sales,Sales Representative,8138,2,4,1,Yes,24,24,2,Divorced,Non-Travel,Technical Degree,1,80,Y
+EMP0088,88,60.0,Yes,Research & Development,Research Director,17185,3,2,4,Yes,19,29,5,Single,Travel_Frequently,Human Resources,1,80,Y
+EMP0089,89,60.0,No,Research & Development,Laboratory Technician,4605,4,3,1,No,8,3,1,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0090,90,52.0,No,Sales,Sales Representative,9702,4,2,2,No,8,4,3,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0091,91,20.0,No,Research & Development,Manager,15020,4,1,3,No,0,11,5,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0092,92,25.0,No,Sales,Sales Representative,5386,2,3,1,No,4,29,2,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0093,93,57.0,No,Research & Development,Manager,16165,4,3,4,No,12,11,5,Single,Non-Travel,Other,1,80,Y
+EMP0094,94,44.0,No,Sales,Manager,15856,4,1,4,Yes,10,21,5,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0095,95,31.0,No,Sales,Manager,13198,3,4,3,Yes,11,24,4,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0096,96,24.0,No,Research & Development,Laboratory Technician,2871,2,4,4,Yes,3,18,1,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0097,97,34.0,Yes,Research & Development,Research Scientist,3943,1,4,4,No,3,27,1,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0098,98,50.0,No,Research & Development,Manufacturing Director,14161,2,3,4,Yes,8,7,4,Single,Travel_Rarely,Other,1,80,Y
+EMP0099,99,31.0,No,Research & Development,Manufacturing Director,12498,4,1,4,No,4,27,4,Married,Travel_Frequently,Technical Degree,1,80,Y
+EMP0100,100,,Yes,Research & Development,Research Director,12980,2,4,4,No,0,12,4,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0101,101,25.0,Yes,Sales,Sales Representative,5548,3,2,1,No,2,20,2,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0102,102,34.0,No,Research & Development,Healthcare Representative,7501,2,2,3,No,1,24,2,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0103,103,47.0,No,Research & Development,Research Director,15615,2,3,4,No,7,11,5,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0104,104,49.0,No,Research & Development,Research Director,17233,3,4,4,Yes,0,1,5,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0105,105,43.0,Yes,Research & Development,Laboratory Technician,6339,3,4,2,Yes,16,8,2,Single,Travel_Frequently,Marketing,1,80,Y
+EMP0106,106,23.0,No,Research & Development,Research Scientist,3537,4,3,4,No,2,7,1,Married,Travel_Frequently,Marketing,1,80,Y
+EMP0107,107,20.0,No,Research & Development,Healthcare Representative,9070,4,3,3,No,0,19,3,Divorced,Non-Travel,Medical,1,80,Y
+EMP0108,108,25.0,Yes,Sales,Sales Executive,2656,2,1,3,No,0,27,1,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0109,109,32.0,No,Research & Development,Healthcare Representative,7448,4,4,3,No,11,20,2,Married,Travel_Frequently,Technical Degree,1,80,Y
+EMP0110,110,53.0,No,Research & Development,Laboratory Technician,4327,3,4,3,No,11,3,1,Married,Travel_Rarely,Other,1,80,Y
+EMP0111,111,52.0,No,Sales,Sales Representative,7639,3,3,3,Yes,13,24,2,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0112,112,42.0,No,Human Resources,Manager,15460,3,4,2,No,14,11,5,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0113,113,46.0,No,Research & Development,Research Director,12532,2,3,4,Yes,19,28,4,Divorced,Travel_Frequently,Life Sciences,1,80,Y
+EMP0114,114,54.0,No,Sales,Manager,16419,3,1,4,Yes,19,26,5,Single,Travel_Rarely,Other,1,80,Y
+EMP0115,115,22.0,Yes,Research & Development,Manufacturing Director,11689,3,3,3,Yes,0,18,4,Single,Travel_Rarely,Other,1,80,Y
+EMP0116,116,60.0,Yes,Research & Development,Healthcare Representative,7250,1,3,4,Yes,7,18,2,Single,Travel_Frequently,Other,1,80,Y
+EMP0117,117,55.0,No,Sales,Sales Representative,8066,4,4,3,No,16,26,2,Divorced,Non-Travel,Life Sciences,1,80,Y
+EMP0118,118,50.0,No,Research & Development,Research Director,13692,3,3,2,No,30,9,4,Single,Non-Travel,Life Sciences,1,80,Y
+EMP0119,119,30.0,No,Research & Development,Manufacturing Director,16004,4,4,3,No,8,23,5,Single,Travel_Frequently,Marketing,1,80,Y
+EMP0120,120,24.0,No,Research & Development,Research Scientist,3010,3,3,3,No,0,3,1,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0121,121,31.0,No,Research & Development,Research Director,11734,4,3,3,Yes,9,25,4,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0122,122,53.0,Yes,Research & Development,Research Director,16113,4,1,2,Yes,14,25,5,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0123,123,30.0,No,Research & Development,Laboratory Technician,3563,2,2,3,No,2,8,1,Married,Travel_Frequently,Medical,1,80,Y
+EMP0124,124,21.0,No,Sales,Sales Representative,6524,4,4,2,No,0,10,2,Married,Non-Travel,Other,1,80,Y
+EMP0125,125,24.0,No,Sales,Sales Executive,3190,1,3,3,No,1,9,1,Married,Travel_Rarely,Medical,1,80,Y
+EMP0126,126,41.0,No,Research & Development,Laboratory Technician,4753,2,4,3,No,17,19,1,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0127,127,52.0,Yes,Sales,Sales Executive,5700,2,3,2,Yes,10,10,1,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0128,128,42.0,No,Human Resources,Human Resources,4881,3,3,4,No,6,24,1,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0129,129,59.0,No,Sales,Sales Executive,4793,3,3,3,No,5,9,1,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0130,130,22.0,No,Research & Development,Manager,12935,3,3,3,No,1,2,4,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0131,131,40.0,No,Research & Development,Research Director,13671,4,3,4,Yes,9,25,4,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0132,132,20.0,Yes,Sales,Sales Executive,2726,2,4,4,No,0,25,1,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0133,133,25.0,No,Sales,Sales Executive,2809,4,4,1,No,1,13,1,Single,Travel_Rarely,Medical,1,80,Y
+EMP0134,134,26.0,No,Research & Development,Manufacturing Director,12830,4,4,2,No,6,22,4,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0135,135,59.0,No,Research & Development,Manager,14289,3,4,2,Yes,13,9,4,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0136,136,35.0,No,Human Resources,Manager,16410,3,3,3,No,0,14,5,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0137,137,58.0,No,Sales,Sales Executive,5415,3,3,2,Yes,11,28,1,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0138,138,23.0,No,Research & Development,Manufacturing Director,15333,3,3,3,Yes,0,2,5,Divorced,Travel_Frequently,Human Resources,1,80,Y
+EMP0139,139,32.0,No,Human Resources,Human Resources,2848,2,3,2,No,11,1,1,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0140,140,46.0,No,Research & Development,Healthcare Representative,11113,2,4,3,Yes,6,27,3,Married,Travel_Frequently,Technical Degree,1,80,Y
+EMP0141,141,39.0,No,Human Resources,Human Resources,4804,3,4,3,No,6,5,1,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0142,142,38.0,No,Research & Development,Manager,15163,3,2,3,No,3,2,5,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0143,143,46.0,No,Research & Development,Manager,16024,4,4,3,No,15,29,5,Married,Non-Travel,Life Sciences,1,80,Y
+EMP0144,144,57.0,No,Research & Development,Manufacturing Director,13725,4,3,3,Yes,23,13,4,Single,Travel_Frequently,Marketing,1,80,Y
+EMP0145,145,54.0,No,Research & Development,Research Scientist,5208,1,1,1,No,20,8,1,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0146,146,32.0,No,Sales,Manager,13214,3,3,4,Yes,9,6,4,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0147,147,42.0,No,Human Resources,Human Resources,4784,2,2,1,No,22,18,1,Single,Travel_Rarely,Medical,1,80,Y
+EMP0148,148,19.0,No,Research & Development,Manager,15985,4,3,2,No,0,8,5,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0149,149,31.0,No,Research & Development,Research Scientist,3063,4,3,3,Yes,4,3,1,Married,Travel_Frequently,Medical,1,80,Y
+EMP0150,150,58.0,No,,Manager,16660,4,4,3,Yes,31,11,5,Married,Non-Travel,Human Resources,1,80,Y
+EMP0151,151,46.0,No,Sales,Sales Representative,6862,1,4,3,Yes,11,13,2,Divorced,Travel_Frequently,Human Resources,1,80,Y
+EMP0152,152,20.0,No,Research & Development,Manufacturing Director,12153,4,3,4,Yes,0,10,4,Single,Travel_Frequently,Medical,1,80,Y
+EMP0153,153,21.0,Yes,Research & Development,Laboratory Technician,2622,3,4,3,Yes,0,16,1,Single,Travel_Rarely,Other,1,80,Y
+EMP0154,154,43.0,No,Sales,Sales Executive,4906,4,3,3,Yes,22,6,1,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0155,155,21.0,No,Sales,Sales Representative,6978,3,1,2,Yes,1,4,2,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0156,156,24.0,No,Research & Development,Research Director,16064,3,3,3,No,1,18,5,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0157,157,36.0,No,Research & Development,Manager,16237,4,4,3,No,3,23,5,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0158,158,45.0,No,Sales,Manager,16491,3,3,3,No,14,6,5,Divorced,Travel_Frequently,Human Resources,1,80,Y
+EMP0159,159,22.0,Yes,Research & Development,Manager,15994,1,1,4,Yes,0,27,5,Divorced,Non-Travel,Other,1,80,Y
+EMP0160,160,43.0,No,Sales,Sales Executive,3298,3,4,4,No,6,7,1,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0161,161,23.0,Yes,Research & Development,Research Director,14437,3,4,3,Yes,3,12,5,Married,Travel_Rarely,Medical,1,80,Y
+EMP0162,162,45.0,Yes,Sales,Sales Representative,7555,3,4,2,Yes,3,24,2,Married,Non-Travel,Marketing,1,80,Y
+EMP0163,163,21.0,No,Research & Development,Manufacturing Director,11788,2,4,3,Yes,1,7,4,Married,Travel_Frequently,Other,1,80,Y
+EMP0164,164,31.0,Yes,Sales,Sales Representative,10254,3,2,3,No,8,21,3,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0165,165,21.0,Yes,Research & Development,Research Scientist,6164,3,4,2,No,0,9,2,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0166,166,23.0,No,Sales,Sales Representative,6787,3,2,2,No,2,29,2,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0167,167,27.0,No,Human Resources,Human Resources,3409,3,4,3,No,3,22,1,Divorced,Travel_Frequently,Other,1,80,Y
+EMP0168,168,44.0,No,Sales,Sales Representative,10180,1,1,3,No,0,10,3,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0169,169,42.0,No,Research & Development,Manufacturing Director,15506,2,2,2,No,8,4,5,Single,Travel_Rarely,Other,1,80,Y
+EMP0170,170,32.0,No,Sales,Sales Representative,6167,3,2,3,No,10,18,2,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0171,171,25.0,Yes,Sales,Manager,12339,3,1,4,No,5,23,4,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0172,172,47.0,No,Research & Development,Healthcare Representative,10979,3,2,1,No,0,4,3,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0173,173,52.0,No,Research & Development,Manager,14209,3,4,3,No,8,21,4,Married,Travel_Frequently,Medical,1,80,Y
+EMP0174,174,43.0,No,Research & Development,Healthcare Representative,9439,4,3,4,No,17,26,3,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0175,175,34.0,No,Sales,Manager,16682,3,2,3,No,7,24,5,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0176,176,18.0,No,Sales,Manager,12602,3,3,3,Yes,0,3,4,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0177,177,53.0,No,Sales,Manager,17537,3,2,4,No,22,27,5,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0178,178,53.0,No,Research & Development,Research Director,14315,4,3,1,No,13,26,4,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0179,179,20.0,No,Sales,Sales Executive,5272,4,4,3,No,0,28,2,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0180,180,53.0,No,Research & Development,Research Director,13422,3,3,3,No,13,9,4,Divorced,Non-Travel,Technical Degree,1,80,Y
+EMP0181,181,58.0,No,Research & Development,Research Director,17150,3,3,4,No,11,3,5,Married,Travel_Frequently,Marketing,1,80,Y
+EMP0182,182,22.0,Yes,Research & Development,Manager,13152,4,3,1,No,1,24,4,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0183,183,29.0,No,Research & Development,Research Scientist,3369,3,3,3,No,2,4,1,Married,Travel_Frequently,Technical Degree,1,80,Y
+EMP0184,184,19.0,Yes,Research & Development,Manufacturing Director,15842,2,3,4,Yes,0,29,5,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0185,185,59.0,No,Human Resources,Human Resources,4916,2,3,2,Yes,12,29,1,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0186,186,60.0,Yes,Sales,Sales Executive,4440,3,2,3,Yes,40,9,1,Single,Travel_Rarely,Other,1,80,Y
+EMP0187,187,56.0,No,Research & Development,Manager,17417,4,2,2,No,18,12,5,Single,Travel_Rarely,Other,1,80,Y
+EMP0188,188,50.0,No,Sales,Manager,17076,1,3,1,Yes,22,17,5,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0189,189,50.0,No,Research & Development,Laboratory Technician,5374,3,4,1,Yes,14,9,1,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0190,190,28.0,No,Research & Development,Research Director,15641,2,2,2,No,4,2,5,Married,Travel_Frequently,Other,1,80,Y
+EMP0191,191,19.0,Yes,Research & Development,Research Director,11284,3,3,1,Yes,0,17,4,Divorced,Travel_Frequently,Life Sciences,1,80,Y
+EMP0192,192,38.0,No,Sales,Sales Representative,7452,2,3,4,No,1,3,2,Divorced,Travel_Frequently,Marketing,1,80,Y
+EMP0193,193,28.0,Yes,Research & Development,Laboratory Technician,3641,4,3,3,Yes,4,7,1,Single,Travel_Frequently,Technical Degree,1,80,Y
+EMP0194,194,37.0,No,Research & Development,Laboratory Technician,4392,3,1,3,No,5,5,1,Married,Travel_Rarely,Medical,1,80,Y
+EMP0195,195,22.0,No,Research & Development,Manufacturing Director,11756,3,1,1,No,1,19,4,Married,Travel_Frequently,Medical,1,80,Y
+EMP0196,196,47.0,Yes,Research & Development,Laboratory Technician,3619,3,3,3,No,8,17,1,Single,Travel_Rarely,Other,1,80,Y
+EMP0197,197,34.0,No,Research & Development,Research Director,12988,3,3,2,Yes,6,19,4,Married,Travel_Frequently,Marketing,1,80,Y
+EMP0198,198,38.0,No,Research & Development,Healthcare Representative,6138,3,3,3,Yes,2,13,2,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0199,199,52.0,No,Sales,Sales Representative,7461,3,4,2,No,18,27,2,Married,Travel_Frequently,Other,1,80,Y
+EMP0200,200,,Yes,Research & Development,Research Director,15025,1,3,3,Yes,5,17,5,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0201,201,49.0,No,Research & Development,Laboratory Technician,5160,2,4,3,No,24,19,1,Single,Travel_Frequently,Medical,1,80,Y
+EMP0202,202,35.0,No,Research & Development,Healthcare Representative,9012,2,1,4,No,0,1,3,Divorced,Travel_Frequently,Marketing,1,80,Y
+EMP0203,203,30.0,No,Human Resources,Human Resources,6319,4,4,1,No,9,10,2,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0204,204,41.0,Yes,Sales,Sales Representative,10476,4,2,4,Yes,6,3,3,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0205,205,30.0,No,Sales,Sales Executive,5800,4,4,3,Yes,8,2,2,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0206,206,55.0,No,Research & Development,Manufacturing Director,17846,4,1,4,No,15,2,5,Divorced,Travel_Frequently,Life Sciences,1,80,Y
+EMP0207,207,55.0,No,Research & Development,Laboratory Technician,4033,2,2,2,No,13,24,1,Divorced,Non-Travel,Human Resources,1,80,Y
+EMP0208,208,56.0,No,Research & Development,Research Scientist,4680,3,3,3,Yes,16,23,1,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0209,209,37.0,No,Sales,Sales Representative,7851,4,4,3,No,12,27,2,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0210,210,51.0,No,Sales,Sales Executive,5264,2,2,4,No,21,6,1,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0211,211,23.0,No,Research & Development,Research Scientist,2917,2,3,2,No,3,4,1,Married,Travel_Frequently,Technical Degree,1,80,Y
+EMP0212,212,23.0,No,Research & Development,Healthcare Representative,5650,3,3,3,No,3,23,2,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0213,213,30.0,No,Research & Development,Healthcare Representative,7075,4,2,2,No,4,10,2,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0214,214,58.0,No,Research & Development,Laboratory Technician,4226,3,1,4,No,12,4,1,Single,Travel_Rarely,Medical,1,80,Y
+EMP0215,215,39.0,No,Research & Development,Manager,16822,2,2,3,No,5,12,5,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0216,216,18.0,No,Sales,Manager,12336,4,4,3,Yes,0,10,4,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0217,217,39.0,No,Sales,Sales Representative,7994,4,3,4,Yes,10,25,2,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0218,218,37.0,No,Research & Development,Research Scientist,3647,4,3,1,No,8,2,1,Married,Travel_Rarely,Other,1,80,Y
+EMP0219,219,42.0,No,Sales,Sales Representative,8048,3,1,2,No,6,4,2,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0220,220,40.0,No,Sales,Sales Executive,3743,4,4,4,No,12,15,1,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0221,221,57.0,No,Sales,Sales Executive,4929,3,4,1,No,25,12,1,Single,Travel_Rarely,Medical,1,80,Y
+EMP0222,222,36.0,No,Research & Development,Manager,12991,3,3,2,No,5,24,4,Single,Travel_Frequently,Human Resources,1,80,Y
+EMP0223,223,43.0,No,Research & Development,Manager,12610,3,2,4,No,14,29,4,Single,Non-Travel,Medical,1,80,Y
+EMP0224,224,39.0,No,Sales,Sales Representative,7982,3,3,4,No,12,11,2,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0225,225,28.0,No,Research & Development,Healthcare Representative,8771,3,3,3,No,8,12,3,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0226,226,55.0,No,Research & Development,Laboratory Technician,4469,4,4,4,No,15,2,1,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0227,227,47.0,No,Sales,Manager,13900,3,2,3,No,21,12,4,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0228,228,45.0,No,Research & Development,Manufacturing Director,12519,3,4,4,Yes,4,27,4,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0229,229,27.0,Yes,Sales,Sales Representative,6116,4,3,3,No,2,20,2,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0230,230,56.0,Yes,Research & Development,Research Director,16584,2,3,3,No,0,26,5,Single,Non-Travel,Medical,1,80,Y
+EMP0231,231,28.0,No,Sales,Sales Executive,3924,2,3,2,No,7,19,1,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0232,232,24.0,No,Sales,Manager,15968,3,4,3,No,3,13,5,Single,Travel_Rarely,Other,1,80,Y
+EMP0233,233,45.0,No,Research & Development,Manufacturing Director,12620,4,3,2,No,3,2,4,Married,Travel_Frequently,Other,1,80,Y
+EMP0234,234,40.0,No,Research & Development,Healthcare Representative,6680,3,3,3,No,5,5,2,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0235,235,38.0,No,Research & Development,Manufacturing Director,15341,4,4,2,No,14,9,5,Single,Travel_Rarely,Other,1,80,Y
+EMP0236,236,54.0,No,Sales,Manager,14008,3,4,4,No,21,21,4,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0237,237,48.0,No,Sales,Manager,12753,3,4,1,Yes,3,16,4,Divorced,Travel_Frequently,Technical Degree,1,80,Y
+EMP0238,238,55.0,No,Sales,Manager,14677,4,3,2,Yes,5,1,4,Divorced,Travel_Frequently,Medical,1,80,Y
+EMP0239,239,51.0,No,Sales,Sales Executive,4231,3,4,4,No,11,16,1,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0240,240,43.0,No,Research & Development,Healthcare Representative,7100,4,2,4,No,1,29,2,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0241,241,50.0,No,Human Resources,Human Resources,5076,4,4,2,No,2,19,1,Divorced,Travel_Frequently,Technical Degree,1,80,Y
+EMP0242,242,48.0,No,Research & Development,Laboratory Technician,7382,3,1,3,No,17,16,2,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0243,243,50.0,No,Research & Development,Research Director,14524,3,3,3,No,13,5,4,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0244,244,58.0,No,Sales,Sales Executive,4558,3,4,4,No,22,14,1,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0245,245,41.0,No,Research & Development,Laboratory Technician,7565,1,3,2,No,4,28,2,Single,Travel_Frequently,Human Resources,1,80,Y
+EMP0246,246,58.0,No,Research & Development,Research Scientist,5018,3,3,4,No,23,10,1,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0247,247,44.0,No,Research & Development,Research Director,12852,1,3,3,No,20,2,4,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0248,248,26.0,No,Sales,Sales Representative,5499,2,1,2,Yes,0,10,2,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0249,249,38.0,No,Research & Development,Research Director,15413,3,3,1,No,16,9,5,Divorced,Non-Travel,Technical Degree,1,80,Y
+EMP0250,250,59.0,No,Sales,Sales Representative,10706,3,4,3,No,20,25,3,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0251,251,26.0,No,Research & Development,Manufacturing Director,13208,3,3,4,Yes,6,17,4,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0252,252,50.0,No,Research & Development,Manager,13401,1,3,4,No,10,16,4,Married,Non-Travel,Medical,1,80,Y
+EMP0253,253,55.0,No,Research & Development,Healthcare Representative,10438,4,3,3,Yes,26,14,3,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0254,254,23.0,No,Sales,Manager,12045,4,4,1,No,1,29,4,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0255,255,57.0,No,Research & Development,Healthcare Representative,8308,1,4,2,No,12,4,2,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0256,256,21.0,No,Research & Development,Research Scientist,3123,1,3,4,Yes,0,5,1,Married,Non-Travel,Life Sciences,1,80,Y
+EMP0257,257,20.0,No,Sales,Manager,11168,1,4,3,No,0,25,4,Single,Travel_Rarely,Other,1,80,Y
+EMP0258,258,42.0,Yes,Sales,Sales Representative,11087,4,3,3,Yes,15,1,3,Single,Non-Travel,Life Sciences,1,80,Y
+EMP0259,259,52.0,No,Research & Development,Research Scientist,8149,4,3,3,No,21,9,2,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0260,260,40.0,No,Research & Development,Manager,15745,4,2,3,No,10,10,5,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0261,261,53.0,No,Research & Development,Laboratory Technician,3955,2,2,2,No,27,24,1,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0262,262,50.0,No,Research & Development,Laboratory Technician,4601,2,3,3,No,1,29,1,Single,Travel_Rarely,Other,1,80,Y
+EMP0263,263,56.0,No,Research & Development,Laboratory Technician,5192,3,4,2,No,0,17,1,Single,Travel_Frequently,Human Resources,1,80,Y
+EMP0264,264,20.0,Yes,Research & Development,Manager,11893,2,1,4,No,0,1,4,Single,Travel_Frequently,Other,1,80,Y
+EMP0265,265,58.0,No,Research & Development,Manager,13961,3,3,1,No,17,19,4,Married,Travel_Rarely,Medical,1,80,Y
+EMP0266,266,57.0,Yes,Human Resources,Manager,14022,1,3,4,No,28,27,4,Single,Travel_Rarely,Medical,1,80,Y
+EMP0267,267,31.0,No,Research & Development,Manufacturing Director,15293,3,4,3,No,10,11,5,Married,Travel_Frequently,Medical,1,80,Y
+EMP0268,268,48.0,No,Sales,Sales Executive,4571,1,4,3,No,12,7,1,Single,Travel_Rarely,Medical,1,80,Y
+EMP0269,269,46.0,No,Research & Development,Healthcare Representative,6619,3,2,2,No,20,26,2,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0270,270,59.0,No,Research & Development,Manager,16103,3,3,2,No,1,12,5,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0271,271,19.0,No,Research & Development,Manufacturing Director,14707,4,3,3,No,0,3,5,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0272,272,49.0,No,Research & Development,Laboratory Technician,4472,3,2,3,No,3,23,1,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0273,273,45.0,No,Research & Development,Manager,13443,3,4,4,No,13,18,4,Single,Travel_Frequently,Human Resources,1,80,Y
+EMP0274,274,57.0,No,Sales,Manager,16179,1,4,4,No,37,16,5,Divorced,Non-Travel,Marketing,1,80,Y
+EMP0275,275,27.0,Yes,Research & Development,Manufacturing Director,13128,3,3,4,No,4,19,4,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0276,276,52.0,No,Research & Development,Research Director,17156,4,1,4,No,2,16,5,Single,Travel_Rarely,Other,1,80,Y
+EMP0277,277,21.0,No,Human Resources,Human Resources,3623,4,3,2,No,1,11,1,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0278,278,22.0,No,Human Resources,Manager,12981,4,4,3,Yes,2,29,4,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0279,279,40.0,Yes,Sales,Sales Executive,3670,3,3,2,Yes,6,4,1,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0280,280,34.0,No,Sales,Sales Representative,6233,4,3,3,No,5,20,2,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0281,281,47.0,Yes,Sales,Sales Representative,7191,3,1,4,Yes,10,22,2,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0282,282,37.0,No,Sales,Sales Representative,6468,3,4,3,No,8,3,2,Single,Travel_Frequently,Marketing,1,80,Y
+EMP0283,283,25.0,Yes,Sales,Sales Executive,2625,3,3,3,No,1,29,1,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0284,284,51.0,No,Research & Development,Laboratory Technician,4555,1,3,3,No,24,8,1,Divorced,Travel_Frequently,Technical Degree,1,80,Y
+EMP0285,285,25.0,Yes,Research & Development,Healthcare Representative,9913,3,3,1,Yes,5,4,3,Married,Travel_Frequently,Medical,1,80,Y
+EMP0286,286,40.0,No,Research & Development,Manufacturing Director,12195,2,3,4,No,2,12,4,Married,Travel_Frequently,Technical Degree,1,80,Y
+EMP0287,287,48.0,Yes,Research & Development,Research Scientist,3680,3,3,4,No,18,12,1,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0288,288,56.0,No,Research & Development,Research Scientist,8141,2,3,4,No,18,28,2,Divorced,Travel_Frequently,Life Sciences,1,80,Y
+EMP0289,289,56.0,No,Research & Development,Research Scientist,4387,2,4,2,No,25,14,1,Divorced,Non-Travel,Human Resources,1,80,Y
+EMP0290,290,55.0,No,Research & Development,Healthcare Representative,8324,2,2,4,No,7,23,2,Single,Travel_Frequently,Human Resources,1,80,Y
+EMP0291,291,27.0,No,Research & Development,Manufacturing Director,12276,4,4,2,No,0,21,4,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0292,292,59.0,No,Sales,Sales Executive,4981,3,3,2,No,26,13,1,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0293,293,56.0,No,Research & Development,Healthcare Representative,11195,3,4,3,No,12,18,3,Married,Travel_Frequently,Other,1,80,Y
+EMP0294,294,38.0,No,Sales,Manager,16490,3,4,3,No,0,25,5,Single,Travel_Frequently,Technical Degree,1,80,Y
+EMP0295,295,52.0,No,Sales,Sales Executive,3839,4,1,3,No,11,1,1,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0296,296,60.0,No,Sales,Sales Executive,4832,4,4,4,No,37,5,1,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0297,297,52.0,No,Research & Development,Research Scientist,5173,3,4,2,No,18,24,1,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0298,298,21.0,Yes,Research & Development,Research Scientist,2207,3,3,3,No,1,14,1,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0299,299,45.0,No,Research & Development,Laboratory Technician,6958,4,2,3,No,11,27,2,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0300,300,,No,,Manager,12951,2,1,1,No,19,8,4,Divorced,Non-Travel,Medical,1,80,Y
+EMP0301,301,44.0,No,Research & Development,Manufacturing Director,14016,2,4,4,No,11,23,4,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0302,302,42.0,No,Sales,Manager,13184,4,4,2,No,19,6,4,Divorced,Non-Travel,Other,1,80,Y
+EMP0303,303,32.0,No,Research & Development,Manager,12589,3,4,3,No,3,27,4,Single,Travel_Frequently,Medical,1,80,Y
+EMP0304,304,40.0,Yes,Sales,Sales Representative,7303,1,4,4,Yes,12,21,2,Divorced,Non-Travel,Other,1,80,Y
+EMP0305,305,26.0,No,Sales,Sales Representative,10123,3,4,2,No,4,27,3,Single,Travel_Frequently,Other,1,80,Y
+EMP0306,306,26.0,Yes,Research & Development,Laboratory Technician,3918,2,1,1,No,5,8,1,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0307,307,59.0,No,Research & Development,Manager,16071,3,3,3,No,16,22,5,Single,Travel_Rarely,Medical,1,80,Y
+EMP0308,308,31.0,No,Sales,Manager,12912,2,3,4,No,4,24,4,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0309,309,40.0,No,Research & Development,Laboratory Technician,7085,3,2,3,No,16,25,2,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0310,310,32.0,No,Research & Development,Manufacturing Director,12118,1,3,3,No,11,8,4,Single,Travel_Rarely,Other,1,80,Y
+EMP0311,311,18.0,No,Research & Development,Healthcare Representative,5825,3,2,2,No,0,8,2,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0312,312,49.0,No,Sales,Manager,12685,3,4,4,Yes,7,7,4,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0313,313,33.0,No,Research & Development,Laboratory Technician,3631,3,3,4,No,12,23,1,Married,Travel_Rarely,Other,1,80,Y
+EMP0314,314,21.0,Yes,Sales,Sales Representative,6319,2,3,2,No,1,16,2,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0315,315,34.0,No,Sales,Manager,12608,2,4,4,No,0,20,4,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0316,316,20.0,No,Human Resources,Manager,14324,3,3,2,Yes,0,29,5,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0317,317,42.0,No,Research & Development,Manager,12694,4,4,2,No,22,9,4,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0318,318,27.0,Yes,Research & Development,Manufacturing Director,15687,4,2,2,No,3,25,5,Married,Travel_Rarely,Medical,1,80,Y
+EMP0319,319,35.0,No,Sales,Manager,12111,4,3,2,No,11,13,4,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0320,320,44.0,No,Sales,Manager,16002,3,3,1,No,10,17,5,Single,Travel_Rarely,Other,1,80,Y
+EMP0321,321,22.0,No,Research & Development,Healthcare Representative,7084,3,2,2,No,2,13,2,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0322,322,53.0,Yes,Sales,Manager,13794,4,4,2,Yes,5,4,4,Married,Travel_Rarely,Medical,1,80,Y
+EMP0323,323,53.0,No,Research & Development,Manufacturing Director,16402,2,4,3,No,8,7,5,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0324,324,32.0,No,Sales,Sales Executive,3773,3,2,4,No,9,4,1,Married,Travel_Rarely,Other,1,80,Y
+EMP0325,325,48.0,No,Human Resources,Human Resources,4682,3,3,4,No,20,2,1,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0326,326,34.0,No,Research & Development,Research Director,12726,3,4,3,No,9,15,4,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0327,327,49.0,No,Research & Development,Healthcare Representative,10260,2,4,2,Yes,7,18,3,Divorced,Travel_Frequently,Marketing,1,80,Y
+EMP0328,328,59.0,No,Sales,Sales Representative,7705,1,1,3,Yes,31,29,2,Married,Travel_Rarely,Medical,1,80,Y
+EMP0329,329,58.0,No,Sales,Manager,14743,2,2,4,Yes,15,2,4,Single,Non-Travel,Medical,1,80,Y
+EMP0330,330,29.0,No,Research & Development,Laboratory Technician,4311,4,3,4,No,3,24,1,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0331,331,19.0,No,Research & Development,Healthcare Representative,6413,3,3,1,Yes,0,18,2,Married,Non-Travel,Human Resources,1,80,Y
+EMP0332,332,23.0,No,Sales,Sales Representative,6097,4,3,3,No,3,18,2,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0333,333,33.0,Yes,Research & Development,Healthcare Representative,7528,3,1,4,No,12,23,2,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0334,334,34.0,No,Sales,Manager,13596,2,3,4,No,14,11,4,Single,Travel_Frequently,Life Sciences,1,80,Y
+EMP0335,335,36.0,No,Research & Development,Research Director,12835,4,4,4,No,1,13,4,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0336,336,37.0,No,Research & Development,Manufacturing Director,15515,3,3,4,No,13,3,5,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0337,337,34.0,No,Research & Development,Healthcare Representative,5828,3,3,4,No,11,12,2,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0338,338,36.0,No,Sales,Sales Executive,4832,1,2,3,No,10,19,1,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0339,339,40.0,Yes,Research & Development,Healthcare Representative,9539,1,1,3,No,13,11,3,Married,Travel_Frequently,Medical,1,80,Y
+EMP0340,340,60.0,No,Research & Development,Research Director,13841,3,2,4,No,6,11,4,Single,Travel_Frequently,Other,1,80,Y
+EMP0341,341,29.0,No,Research & Development,Manager,13394,3,1,4,No,8,20,4,Divorced,Non-Travel,Human Resources,1,80,Y
+EMP0342,342,28.0,No,Research & Development,Research Scientist,3290,3,3,3,No,2,1,1,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0343,343,34.0,Yes,Research & Development,Research Director,12916,4,3,4,Yes,10,15,4,Married,Travel_Rarely,Other,1,80,Y
+EMP0344,344,40.0,No,Research & Development,Research Director,13108,2,3,3,No,5,27,4,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0345,345,51.0,No,Research & Development,Healthcare Representative,7379,2,1,3,Yes,7,29,2,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0346,346,49.0,No,Sales,Sales Representative,7986,2,2,3,No,16,7,2,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0347,347,47.0,No,Research & Development,Manufacturing Director,15717,4,4,2,No,0,26,5,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0348,348,25.0,No,Sales,Manager,11956,4,1,4,Yes,3,22,4,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0349,349,29.0,Yes,Sales,Sales Executive,3690,3,3,3,Yes,2,7,1,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0350,350,50.0,No,Sales,Manager,16179,2,2,3,Yes,1,12,5,Married,Travel_Frequently,Human Resources,1,80,Y
+EMP0351,351,33.0,No,Sales,Manager,14969,1,3,1,No,4,23,5,Married,Travel_Rarely,Other,1,80,Y
+EMP0352,352,56.0,No,Research & Development,Manager,14310,2,2,3,Yes,12,29,4,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0353,353,37.0,No,Research & Development,Manufacturing Director,12506,3,3,4,Yes,13,13,4,Single,Non-Travel,Other,1,80,Y
+EMP0354,354,51.0,No,Research & Development,Research Scientist,3650,3,3,3,No,17,12,1,Single,Travel_Frequently,Life Sciences,1,80,Y
+EMP0355,355,31.0,No,Research & Development,Research Scientist,2783,3,4,2,No,11,18,1,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0356,356,44.0,Yes,Sales,Sales Executive,3767,3,1,4,Yes,7,6,1,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0357,357,35.0,No,Sales,Sales Representative,6662,3,4,1,No,8,23,2,Divorced,Non-Travel,Marketing,1,80,Y
+EMP0358,358,31.0,No,Sales,Sales Executive,3588,4,2,4,No,6,28,1,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0359,359,54.0,No,Sales,Sales Representative,7991,3,3,3,No,15,28,2,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0360,360,39.0,No,Sales,Sales Executive,6114,3,3,4,No,12,11,2,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0361,361,56.0,No,Research & Development,Manager,14011,4,1,3,No,19,27,4,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0362,362,48.0,No,Research & Development,Manager,12842,3,4,1,No,1,25,4,Married,Travel_Rarely,Medical,1,80,Y
+EMP0363,363,55.0,No,Research & Development,Manufacturing Director,14041,2,3,1,Yes,23,13,4,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0364,364,60.0,No,Research & Development,Laboratory Technician,6042,3,4,4,No,18,1,1,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0365,365,23.0,Yes,Research & Development,Research Director,14297,2,4,4,No,1,28,5,Single,Travel_Frequently,Technical Degree,1,80,Y
+EMP0366,366,57.0,No,Sales,Sales Executive,5182,1,2,4,No,19,15,1,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0367,367,59.0,No,Sales,Sales Executive,5081,3,3,1,Yes,10,3,1,Single,Travel_Rarely,Other,1,80,Y
+EMP0368,368,30.0,No,Sales,Sales Representative,8672,4,3,3,Yes,7,7,3,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0369,369,22.0,No,Sales,Sales Executive,2987,3,2,3,No,2,28,1,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0370,370,35.0,No,Research & Development,Healthcare Representative,9828,3,1,3,No,15,24,3,Divorced,Travel_Frequently,Life Sciences,1,80,Y
+EMP0371,371,31.0,No,Research & Development,Research Director,16215,3,1,3,Yes,7,18,5,Divorced,Travel_Frequently,Technical Degree,1,80,Y
+EMP0372,372,30.0,Yes,Sales,Sales Representative,10544,4,1,4,No,6,17,3,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0373,373,51.0,Yes,Research & Development,Manufacturing Director,15727,3,1,3,Yes,26,8,5,Married,Travel_Frequently,Marketing,1,80,Y
+EMP0374,374,18.0,No,Research & Development,Research Director,11378,3,3,4,No,0,16,4,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0375,375,28.0,No,Sales,Sales Executive,4007,3,3,3,No,2,20,1,Divorced,Travel_Frequently,Human Resources,1,80,Y
+EMP0376,376,48.0,No,Research & Development,Healthcare Representative,10162,3,3,3,Yes,26,15,3,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0377,377,30.0,No,Research & Development,Manager,12845,4,2,1,Yes,8,29,4,Married,Travel_Rarely,Medical,1,80,Y
+EMP0378,378,48.0,Yes,Research & Development,Research Scientist,3891,3,3,3,No,28,20,1,Single,Travel_Frequently,Other,1,80,Y
+EMP0379,379,33.0,Yes,Sales,Sales Executive,3597,2,4,3,No,5,17,1,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0380,380,58.0,No,Research & Development,Research Scientist,5720,2,3,3,No,33,23,1,Married,Travel_Frequently,Other,1,80,Y
+EMP0381,381,24.0,No,Sales,Sales Executive,3455,3,3,3,No,3,10,1,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0382,382,33.0,No,Research & Development,Laboratory Technician,3829,3,1,3,No,10,7,1,Married,Travel_Frequently,Other,1,80,Y
+EMP0383,383,47.0,Yes,Sales,Sales Representative,6520,3,4,4,Yes,0,4,2,Single,Travel_Frequently,Human Resources,1,80,Y
+EMP0384,384,38.0,No,Research & Development,Research Scientist,4867,4,2,1,No,5,8,1,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0385,385,24.0,No,Research & Development,Research Scientist,2910,3,3,4,No,2,9,1,Married,Travel_Frequently,Medical,1,80,Y
+EMP0386,386,35.0,Yes,Research & Development,Research Scientist,3320,2,4,2,No,2,25,1,Married,Non-Travel,Technical Degree,1,80,Y
+EMP0387,387,38.0,No,Research & Development,Manager,12896,2,4,2,No,7,26,4,Single,Travel_Frequently,Technical Degree,1,80,Y
+EMP0388,388,34.0,No,Sales,Manager,15492,2,2,3,No,13,16,5,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0389,389,54.0,No,Sales,Sales Representative,11163,3,1,3,No,5,13,3,Divorced,Non-Travel,Life Sciences,1,80,Y
+EMP0390,390,32.0,No,Human Resources,Manager,15247,2,3,4,Yes,6,26,5,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0391,391,46.0,No,Research & Development,Manufacturing Director,12945,3,3,4,No,17,11,4,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0392,392,23.0,No,Research & Development,Laboratory Technician,4013,3,2,3,No,2,10,1,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0393,393,45.0,No,Research & Development,Research Director,13815,2,1,4,No,22,28,4,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0394,394,42.0,No,Research & Development,Manufacturing Director,12240,1,2,2,Yes,4,25,4,Single,Travel_Rarely,Medical,1,80,Y
+EMP0395,395,21.0,Yes,Sales,Sales Executive,3267,2,4,3,No,1,10,1,Single,Travel_Rarely,Other,1,80,Y
+EMP0396,396,54.0,No,Research & Development,Research Scientist,5256,2,1,3,No,8,13,1,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0397,397,43.0,No,Sales,Sales Executive,4959,4,3,3,No,9,19,1,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0398,398,20.0,Yes,Research & Development,Laboratory Technician,3431,4,3,3,No,0,24,1,Married,Travel_Rarely,Other,1,80,Y
+EMP0399,399,27.0,No,Research & Development,Laboratory Technician,2936,3,3,2,No,2,26,1,Married,Travel_Rarely,Medical,1,80,Y
+EMP0400,400,,No,Research & Development,Healthcare Representative,7895,4,3,3,No,11,1,2,Married,Travel_Rarely,Other,1,80,Y
+EMP0401,401,43.0,No,Research & Development,Healthcare Representative,6995,4,2,3,No,1,20,2,Divorced,Non-Travel,Technical Degree,1,80,Y
+EMP0402,402,57.0,No,Sales,Sales Representative,7623,4,3,3,Yes,17,12,2,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0403,403,57.0,No,Research & Development,Manufacturing Director,14128,4,1,3,No,14,3,4,Single,Travel_Frequently,Medical,1,80,Y
+EMP0404,404,32.0,No,Research & Development,Research Director,12104,4,4,4,No,12,3,4,Divorced,Travel_Frequently,Human Resources,1,80,Y
+EMP0405,405,51.0,No,Research & Development,Laboratory Technician,4612,3,3,3,No,12,2,1,Single,Travel_Rarely,Medical,1,80,Y
+EMP0406,406,22.0,No,Research & Development,Healthcare Representative,9065,2,3,3,Yes,0,2,3,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0407,407,38.0,No,Sales,Sales Executive,3252,3,3,2,No,17,7,1,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0408,408,55.0,No,Sales,Sales Executive,4405,4,1,1,No,23,19,1,Single,Travel_Rarely,Medical,1,80,Y
+EMP0409,409,56.0,Yes,Research & Development,Manufacturing Director,16631,2,4,2,Yes,31,10,5,Single,Travel_Rarely,Medical,1,80,Y
+EMP0410,410,57.0,No,Sales,Sales Executive,4404,3,4,2,No,33,20,1,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0411,411,41.0,No,Research & Development,Research Director,13055,3,4,4,No,0,15,4,Single,Travel_Rarely,Other,1,80,Y
+EMP0412,412,54.0,Yes,Research & Development,Laboratory Technician,5133,2,1,3,Yes,17,25,1,Married,Travel_Rarely,Other,1,80,Y
+EMP0413,413,46.0,No,Research & Development,Manufacturing Director,13678,1,1,4,No,21,12,4,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0414,414,41.0,No,Research & Development,Research Director,15693,2,3,2,No,8,21,5,Married,Travel_Frequently,Human Resources,1,80,Y
+EMP0415,415,24.0,Yes,Sales,Manager,13075,2,3,2,No,4,5,4,Single,Travel_Rarely,Other,1,80,Y
+EMP0416,416,44.0,No,Sales,Sales Executive,4467,3,4,4,No,9,25,1,Married,Travel_Frequently,Technical Degree,1,80,Y
+EMP0417,417,45.0,No,Research & Development,Manager,17067,3,2,4,Yes,6,10,5,Married,Travel_Rarely,Other,1,80,Y
+EMP0418,418,21.0,No,Research & Development,Research Scientist,2917,4,1,2,No,0,19,1,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0419,419,48.0,No,Research & Development,Healthcare Representative,10471,2,3,3,No,10,3,3,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0420,420,31.0,Yes,Research & Development,Research Scientist,3083,4,2,1,No,9,1,1,Single,Travel_Rarely,Medical,1,80,Y
+EMP0421,421,52.0,No,Research & Development,Research Director,13260,3,4,1,No,3,7,4,Single,Travel_Rarely,Medical,1,80,Y
+EMP0422,422,48.0,No,Research & Development,Manufacturing Director,14474,4,4,3,No,14,27,4,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0423,423,39.0,No,Sales,Sales Representative,9552,3,1,1,No,11,26,3,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0424,424,33.0,Yes,Research & Development,Research Scientist,3082,3,3,2,No,3,20,1,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0425,425,21.0,Yes,Research & Development,Laboratory Technician,2927,3,3,1,No,1,6,1,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0426,426,56.0,No,Research & Development,Research Director,14700,1,1,2,No,18,4,4,Single,Travel_Rarely,Medical,1,80,Y
+EMP0427,427,46.0,No,Sales,Sales Representative,6494,4,4,3,No,15,24,2,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0428,428,42.0,No,Human Resources,Manager,14166,2,2,3,No,2,10,4,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0429,429,55.0,No,Research & Development,Healthcare Representative,6958,4,3,4,No,12,17,2,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0430,430,24.0,No,Research & Development,Laboratory Technician,6087,4,1,3,No,2,17,2,Divorced,Travel_Frequently,Other,1,80,Y
+EMP0431,431,24.0,Yes,Research & Development,Healthcare Representative,6711,4,4,3,No,0,4,2,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0432,432,36.0,No,Research & Development,Research Scientist,7638,2,3,3,No,14,28,2,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0433,433,29.0,No,Sales,Sales Executive,3190,2,2,2,Yes,5,18,1,Divorced,Travel_Frequently,Human Resources,1,80,Y
+EMP0434,434,46.0,No,Research & Development,Research Director,16585,3,1,3,No,26,9,5,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0435,435,31.0,Yes,Research & Development,Healthcare Representative,9609,3,3,3,No,6,16,3,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0436,436,41.0,No,Research & Development,Research Scientist,3767,3,2,3,No,17,2,1,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0437,437,21.0,No,Research & Development,Research Scientist,3425,3,3,1,No,0,26,1,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0438,438,23.0,Yes,Sales,Sales Representative,5764,2,4,1,Yes,3,17,2,Married,Travel_Rarely,Other,1,80,Y
+EMP0439,439,34.0,No,Research & Development,Manufacturing Director,13793,1,3,2,No,7,27,4,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0440,440,52.0,No,Research & Development,Healthcare Representative,7160,4,4,3,No,16,9,2,Single,Travel_Frequently,Medical,1,80,Y
+EMP0441,441,45.0,No,Sales,Sales Representative,7480,4,2,3,No,19,7,2,Single,Travel_Rarely,Other,1,80,Y
+EMP0442,442,30.0,No,Sales,Sales Executive,4509,3,2,3,No,10,7,1,Married,Travel_Rarely,Other,1,80,Y
+EMP0443,443,25.0,No,Research & Development,Manager,12439,4,2,3,Yes,0,12,4,Single,Travel_Frequently,Life Sciences,1,80,Y
+EMP0444,444,44.0,No,Research & Development,Research Director,15513,3,3,1,No,16,20,5,Married,Travel_Frequently,Life Sciences,1,80,Y
+EMP0445,445,35.0,No,Research & Development,Manager,16628,2,3,2,No,1,23,5,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0446,446,19.0,Yes,Research & Development,Research Scientist,3910,3,4,4,No,0,27,1,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0447,447,24.0,No,Research & Development,Manager,11752,4,3,4,No,2,9,4,Married,Travel_Rarely,Other,1,80,Y
+EMP0448,448,21.0,No,Research & Development,Manager,14246,4,1,2,No,1,14,5,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0449,449,18.0,No,Research & Development,Manufacturing Director,14614,4,4,3,Yes,0,2,5,Married,Travel_Frequently,Medical,1,80,Y
+EMP0450,450,22.0,No,,Sales Representative,5388,4,2,3,No,2,6,2,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0451,451,38.0,No,Sales,Sales Representative,7049,3,2,3,Yes,4,3,2,Divorced,Travel_Frequently,Technical Degree,1,80,Y
+EMP0452,452,60.0,No,Research & Development,Research Director,17213,2,3,4,No,7,1,5,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0453,453,38.0,No,Sales,Sales Representative,7521,3,3,2,No,15,4,2,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0454,454,40.0,No,Research & Development,Manager,12511,2,2,4,No,12,26,4,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0455,455,25.0,No,Sales,Sales Executive,6415,3,2,2,No,4,27,2,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0456,456,20.0,Yes,Research & Development,Laboratory Technician,3701,1,3,4,No,0,20,1,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0457,457,47.0,No,Research & Development,Manufacturing Director,16804,2,3,1,No,23,10,5,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0458,458,33.0,Yes,Research & Development,Laboratory Technician,4620,3,4,4,Yes,10,18,1,Divorced,Non-Travel,Medical,1,80,Y
+EMP0459,459,24.0,No,Research & Development,Manufacturing Director,11348,4,1,3,No,3,20,4,Single,Non-Travel,Medical,1,80,Y
+EMP0460,460,18.0,No,Research & Development,Manufacturing Director,12333,3,3,3,No,0,5,4,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0461,461,54.0,No,Research & Development,Healthcare Representative,7491,4,3,3,No,20,4,2,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0462,462,43.0,Yes,Research & Development,Healthcare Representative,7346,3,3,2,Yes,13,27,2,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0463,463,37.0,No,Research & Development,Research Scientist,4202,4,3,3,Yes,11,3,1,Single,Travel_Rarely,Other,1,80,Y
+EMP0464,464,60.0,No,Research & Development,Manager,14556,2,1,2,No,13,25,4,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0465,465,35.0,Yes,Research & Development,Research Scientist,6569,4,4,4,Yes,5,13,2,Married,Non-Travel,Medical,1,80,Y
+EMP0466,466,42.0,No,Sales,Sales Executive,4685,3,2,2,No,4,22,1,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0467,467,50.0,No,Research & Development,Research Director,13652,4,3,2,No,29,3,4,Single,Travel_Frequently,Human Resources,1,80,Y
+EMP0468,468,52.0,No,Sales,Sales Executive,5481,1,2,3,No,17,13,1,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0469,469,60.0,No,Research & Development,Laboratory Technician,5194,2,3,2,Yes,23,21,1,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0470,470,29.0,No,Research & Development,Laboratory Technician,3927,3,2,2,Yes,5,21,1,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0471,471,47.0,No,Research & Development,Research Scientist,7588,4,4,3,No,7,19,2,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0472,472,59.0,No,Sales,Sales Executive,4278,4,2,4,No,11,8,1,Married,Travel_Rarely,Other,1,80,Y
+EMP0473,473,43.0,No,Research & Development,Manager,13892,3,3,2,No,15,13,4,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0474,474,19.0,No,Sales,Sales Representative,8155,4,3,3,Yes,0,23,3,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0475,475,23.0,Yes,Research & Development,Healthcare Representative,6551,4,3,2,No,0,9,2,Single,Travel_Rarely,Medical,1,80,Y
+EMP0476,476,19.0,No,Sales,Sales Representative,9107,2,3,1,No,0,23,3,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0477,477,29.0,No,Research & Development,Manufacturing Director,13025,4,3,3,No,8,2,4,Single,Travel_Rarely,Other,1,80,Y
+EMP0478,478,39.0,No,Sales,Manager,15078,2,2,3,Yes,10,16,5,Single,Non-Travel,Medical,1,80,Y
+EMP0479,479,19.0,No,Research & Development,Laboratory Technician,3956,3,4,3,No,0,16,1,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0480,480,26.0,No,Research & Development,Manager,15828,4,2,3,Yes,3,13,5,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0481,481,20.0,No,Sales,Sales Representative,5825,4,2,4,Yes,0,27,2,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0482,482,47.0,No,Research & Development,Manufacturing Director,15480,3,2,4,Yes,1,7,5,Single,Travel_Rarely,Other,1,80,Y
+EMP0483,483,38.0,No,Research & Development,Manager,13560,3,4,3,Yes,0,1,4,Single,Travel_Frequently,Marketing,1,80,Y
+EMP0484,484,42.0,No,Research & Development,Manufacturing Director,12460,3,2,1,Yes,20,20,4,Married,Travel_Frequently,Other,1,80,Y
+EMP0485,485,37.0,Yes,Research & Development,Laboratory Technician,3666,4,4,2,Yes,15,15,1,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0486,486,30.0,Yes,Human Resources,Manager,15403,1,2,3,No,1,17,5,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0487,487,33.0,No,Research & Development,Laboratory Technician,4436,4,3,1,Yes,6,25,1,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0488,488,47.0,No,Sales,Manager,12915,3,4,4,No,0,29,4,Single,Non-Travel,Human Resources,1,80,Y
+EMP0489,489,54.0,Yes,Research & Development,Research Scientist,5025,4,1,4,Yes,29,17,1,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0490,490,52.0,No,Research & Development,Laboratory Technician,4707,2,2,3,No,1,9,1,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0491,491,23.0,Yes,Research & Development,Research Scientist,6062,4,1,4,Yes,1,7,2,Divorced,Travel_Frequently,Human Resources,1,80,Y
+EMP0492,492,48.0,No,Research & Development,Research Scientist,4943,1,2,4,No,24,27,1,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0493,493,26.0,Yes,Sales,Sales Representative,6890,2,1,3,No,0,16,2,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0494,494,48.0,No,Sales,Sales Executive,5149,2,3,3,No,21,18,1,Divorced,Travel_Frequently,Human Resources,1,80,Y
+EMP0495,495,45.0,No,Research & Development,Manufacturing Director,16512,4,2,3,No,2,9,5,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0496,496,56.0,No,Research & Development,Healthcare Representative,8716,4,4,2,No,31,18,2,Single,Travel_Rarely,Other,1,80,Y
+EMP0497,497,26.0,No,Research & Development,Manufacturing Director,13377,3,3,2,No,6,2,4,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0498,498,29.0,Yes,Research & Development,Laboratory Technician,3474,2,1,4,Yes,0,14,1,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0499,499,41.0,No,Sales,Sales Representative,10220,1,3,2,No,11,25,3,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0500,500,,No,Research & Development,Healthcare Representative,10869,3,3,4,No,12,21,3,Divorced,Non-Travel,Technical Degree,1,80,Y
+EMP0501,501,51.0,No,Research & Development,Laboratory Technician,4387,3,3,4,No,30,14,1,Married,Non-Travel,Other,1,80,Y
+EMP0502,502,42.0,No,Research & Development,Healthcare Representative,7075,2,3,4,No,10,8,2,Divorced,Travel_Frequently,Marketing,1,80,Y
+EMP0503,503,51.0,No,Research & Development,Laboratory Technician,4788,3,2,4,No,11,25,1,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0504,504,57.0,No,Research & Development,Healthcare Representative,8740,4,3,4,No,18,22,2,Single,Non-Travel,Marketing,1,80,Y
+EMP0505,505,19.0,No,Research & Development,Research Director,13009,4,4,3,No,0,29,4,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0506,506,54.0,No,Research & Development,Research Scientist,8059,3,4,3,Yes,32,8,2,Single,Travel_Rarely,Other,1,80,Y
+EMP0507,507,51.0,No,Research & Development,Manufacturing Director,17136,3,4,4,No,22,14,5,Married,Travel_Rarely,Medical,1,80,Y
+EMP0508,508,56.0,No,Research & Development,Research Scientist,5059,3,3,3,No,16,1,1,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0509,509,46.0,No,Research & Development,Laboratory Technician,4177,3,4,3,Yes,14,14,1,Single,Non-Travel,Medical,1,80,Y
+EMP0510,510,29.0,Yes,Sales,Sales Executive,3584,3,2,3,Yes,7,8,1,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0511,511,52.0,No,Research & Development,Research Director,16407,4,4,3,No,28,27,5,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0512,512,59.0,No,Research & Development,Laboratory Technician,4282,4,3,2,No,16,2,1,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0513,513,44.0,No,Research & Development,Research Scientist,7463,3,2,3,No,24,13,2,Single,Travel_Frequently,Other,1,80,Y
+EMP0514,514,60.0,No,Research & Development,Manager,14980,3,4,4,No,38,5,4,Married,Travel_Rarely,Medical,1,80,Y
+EMP0515,515,44.0,No,Research & Development,Research Scientist,8203,3,4,3,No,16,27,2,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0516,516,33.0,No,Sales,Sales Representative,6610,4,1,3,No,0,15,2,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0517,517,42.0,No,Sales,Manager,12833,4,2,3,No,4,18,4,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0518,518,60.0,No,Research & Development,Research Scientist,4703,3,3,3,No,28,16,1,Married,Travel_Frequently,Human Resources,1,80,Y
+EMP0519,519,37.0,No,Research & Development,Manager,13304,3,3,2,No,17,7,4,Single,Travel_Rarely,Medical,1,80,Y
+EMP0520,520,24.0,No,Research & Development,Manager,13257,3,4,3,No,2,10,4,Married,Travel_Frequently,Marketing,1,80,Y
+EMP0521,521,53.0,No,Sales,Sales Representative,7587,4,4,4,No,11,21,2,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0522,522,36.0,No,Human Resources,Manager,12813,3,4,2,Yes,12,10,4,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0523,523,54.0,No,Sales,Manager,13438,3,4,3,No,23,11,4,Divorced,Travel_Frequently,Life Sciences,1,80,Y
+EMP0524,524,30.0,No,Sales,Sales Representative,8943,4,4,4,No,1,7,3,Divorced,Travel_Frequently,Life Sciences,1,80,Y
+EMP0525,525,46.0,No,Sales,Manager,14016,4,4,2,No,4,2,4,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0526,526,43.0,Yes,Research & Development,Manufacturing Director,16942,1,4,3,No,4,29,5,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0527,527,18.0,No,Research & Development,Laboratory Technician,2138,3,3,3,Yes,0,18,1,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0528,528,46.0,Yes,Research & Development,Laboratory Technician,3997,3,3,3,Yes,5,20,1,Single,Travel_Rarely,Other,1,80,Y
+EMP0529,529,43.0,No,Research & Development,Healthcare Representative,7329,4,1,4,No,19,29,2,Divorced,Travel_Frequently,Technical Degree,1,80,Y
+EMP0530,530,32.0,No,Sales,Sales Representative,6257,3,4,2,Yes,8,14,2,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0531,531,52.0,No,Research & Development,Research Director,14407,4,3,3,No,19,11,4,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0532,532,23.0,Yes,Sales,Manager,11404,4,2,1,Yes,1,9,4,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0533,533,41.0,No,Research & Development,Manager,15888,3,4,2,No,10,12,5,Married,Travel_Rarely,Medical,1,80,Y
+EMP0534,534,48.0,No,Sales,Sales Representative,9683,3,4,3,Yes,27,2,3,Divorced,Travel_Frequently,Human Resources,1,80,Y
+EMP0535,535,20.0,No,Research & Development,Manufacturing Director,11727,4,2,4,No,0,15,4,Married,Travel_Rarely,Medical,1,80,Y
+EMP0536,536,57.0,No,Research & Development,Manufacturing Director,14907,1,4,3,No,18,2,4,Single,Travel_Frequently,Other,1,80,Y
+EMP0537,537,29.0,No,Sales,Sales Representative,9955,3,4,2,Yes,6,13,3,Married,Travel_Rarely,Other,1,80,Y
+EMP0538,538,18.0,Yes,Research & Development,Manufacturing Director,12564,3,1,3,No,0,11,4,Married,Travel_Frequently,Marketing,1,80,Y
+EMP0539,539,59.0,No,Sales,Sales Representative,11444,3,3,3,No,38,7,3,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0540,540,18.0,Yes,Sales,Sales Executive,3915,4,1,2,No,0,12,1,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0541,541,24.0,No,Research & Development,Research Scientist,5786,4,3,3,Yes,4,29,2,Married,Travel_Frequently,Life Sciences,1,80,Y
+EMP0542,542,35.0,No,Research & Development,Laboratory Technician,4517,3,4,2,No,7,2,1,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0543,543,56.0,Yes,Research & Development,Research Scientist,7292,1,4,3,No,21,9,2,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0544,544,51.0,No,Human Resources,Manager,12874,2,2,2,No,28,26,4,Single,Travel_Frequently,Human Resources,1,80,Y
+EMP0545,545,38.0,No,Sales,Sales Representative,6715,3,2,4,No,17,10,2,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0546,546,18.0,No,Research & Development,Healthcare Representative,9161,4,4,4,No,0,7,3,Married,Travel_Rarely,Other,1,80,Y
+EMP0547,547,18.0,No,Sales,Manager,11734,4,2,2,Yes,0,14,4,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0548,548,48.0,No,Sales,Sales Executive,4416,3,2,2,Yes,10,20,1,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0549,549,42.0,No,Research & Development,Research Director,13681,4,4,4,Yes,1,10,4,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0550,550,30.0,No,Research & Development,Healthcare Representative,10181,3,3,2,No,10,20,3,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0551,551,51.0,Yes,Research & Development,Research Scientist,5344,3,3,3,Yes,25,15,1,Divorced,Travel_Frequently,Life Sciences,1,80,Y
+EMP0552,552,46.0,No,Research & Development,Research Director,16498,3,1,4,No,25,10,5,Divorced,Travel_Frequently,Life Sciences,1,80,Y
+EMP0553,553,19.0,No,Research & Development,Healthcare Representative,5730,1,3,3,No,0,9,2,Married,Travel_Rarely,Medical,1,80,Y
+EMP0554,554,45.0,No,Research & Development,Research Scientist,3788,3,4,1,No,11,13,1,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0555,555,20.0,Yes,Research & Development,Healthcare Representative,5517,3,1,2,No,0,18,2,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0556,556,45.0,No,Research & Development,Manufacturing Director,13203,2,4,4,No,20,12,4,Divorced,Non-Travel,Other,1,80,Y
+EMP0557,557,28.0,No,Sales,Manager,12369,3,4,1,Yes,3,28,4,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0558,558,29.0,No,Research & Development,Laboratory Technician,4418,3,2,1,No,9,28,1,Married,Travel_Rarely,Other,1,80,Y
+EMP0559,559,26.0,Yes,Sales,Sales Executive,3566,3,4,2,Yes,2,15,1,Single,Travel_Rarely,Medical,1,80,Y
+EMP0560,560,20.0,No,Research & Development,Healthcare Representative,6587,3,2,3,No,0,22,2,Married,Non-Travel,Life Sciences,1,80,Y
+EMP0561,561,45.0,No,Research & Development,Research Director,17186,3,3,2,No,5,14,5,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0562,562,42.0,No,Research & Development,Research Scientist,3861,3,4,4,No,22,5,1,Single,Travel_Frequently,Other,1,80,Y
+EMP0563,563,32.0,No,Research & Development,Manufacturing Director,13505,4,3,3,No,6,15,4,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0564,564,22.0,Yes,Sales,Sales Executive,2470,3,1,2,Yes,2,9,1,Single,Travel_Rarely,Medical,1,80,Y
+EMP0565,565,40.0,Yes,Research & Development,Research Scientist,7022,3,4,3,No,18,9,2,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0566,566,21.0,No,Research & Development,Healthcare Representative,6790,2,3,3,No,1,18,2,Single,Travel_Frequently,Human Resources,1,80,Y
+EMP0567,567,38.0,No,Research & Development,Research Scientist,4725,1,3,4,No,16,25,1,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0568,568,40.0,No,Research & Development,Research Director,12388,3,3,3,No,14,26,4,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0569,569,32.0,No,Research & Development,Laboratory Technician,2773,2,3,3,No,4,10,1,Single,Travel_Rarely,Other,1,80,Y
+EMP0570,570,50.0,Yes,Research & Development,Research Scientist,4815,4,3,3,No,23,13,1,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0571,571,44.0,Yes,Research & Development,Healthcare Representative,9876,2,3,3,No,17,15,3,Divorced,Travel_Frequently,Human Resources,1,80,Y
+EMP0572,572,31.0,No,Human Resources,Manager,13008,1,1,2,No,6,28,4,Single,Non-Travel,Human Resources,1,80,Y
+EMP0573,573,32.0,No,Research & Development,Manager,15535,3,1,4,Yes,12,29,5,Married,Travel_Frequently,Technical Degree,1,80,Y
+EMP0574,574,47.0,No,Sales,Sales Representative,8047,2,4,4,No,6,23,2,Married,Non-Travel,Human Resources,1,80,Y
+EMP0575,575,48.0,No,Sales,Sales Executive,4302,2,4,2,No,2,15,1,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0576,576,36.0,No,Research & Development,Manager,15091,3,3,3,No,8,5,5,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0577,577,26.0,Yes,Research & Development,Manager,16133,4,2,4,No,2,19,5,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0578,578,45.0,No,Sales,Sales Representative,7274,2,3,4,No,9,25,2,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0579,579,23.0,No,Research & Development,Manufacturing Director,12419,3,2,4,No,0,5,4,Divorced,Non-Travel,Marketing,1,80,Y
+EMP0580,580,43.0,No,Sales,Sales Representative,7442,2,3,3,No,19,26,2,Single,Travel_Frequently,Medical,1,80,Y
+EMP0581,581,23.0,No,Research & Development,Healthcare Representative,5574,4,4,4,No,1,13,2,Single,Non-Travel,Marketing,1,80,Y
+EMP0582,582,46.0,No,Sales,Sales Executive,6673,3,1,4,No,26,28,2,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0583,583,42.0,No,Research & Development,Research Director,16934,3,3,4,Yes,6,15,5,Single,Travel_Frequently,Medical,1,80,Y
+EMP0584,584,18.0,No,Sales,Sales Representative,9097,3,2,4,No,0,21,3,Single,Travel_Rarely,Other,1,80,Y
+EMP0585,585,23.0,No,Research & Development,Research Director,12108,3,3,3,No,3,2,4,Married,Travel_Frequently,Medical,1,80,Y
+EMP0586,586,30.0,Yes,Sales,Manager,14624,1,2,3,Yes,8,17,5,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0587,587,41.0,No,Research & Development,Research Scientist,3406,2,4,2,No,17,2,1,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0588,588,34.0,No,Sales,Sales Representative,8856,3,3,2,No,0,16,3,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0589,589,33.0,No,Sales,Sales Executive,3462,2,3,3,No,13,19,1,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0590,590,44.0,No,Research & Development,Research Scientist,5062,3,3,2,Yes,19,23,1,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0591,591,34.0,No,Research & Development,Research Director,13309,3,4,4,No,0,3,4,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0592,592,34.0,No,Sales,Sales Representative,8862,4,3,3,No,0,8,3,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0593,593,33.0,No,Sales,Sales Representative,5821,1,3,2,Yes,2,20,2,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0594,594,57.0,No,Sales,Sales Executive,5151,3,2,4,Yes,6,29,1,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0595,595,60.0,No,Sales,Sales Executive,7233,3,3,3,Yes,4,11,2,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0596,596,34.0,No,Research & Development,Healthcare Representative,6771,3,3,3,No,2,29,2,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0597,597,21.0,Yes,Research & Development,Manager,12866,3,1,3,No,1,23,4,Single,Travel_Rarely,Medical,1,80,Y
+EMP0598,598,48.0,No,Sales,Sales Executive,8328,4,1,1,No,25,4,2,Married,Travel_Frequently,Life Sciences,1,80,Y
+EMP0599,599,20.0,Yes,Sales,Sales Executive,2376,4,2,4,No,0,6,1,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0600,600,,No,,Manager,12809,3,3,4,No,0,16,4,Single,Travel_Frequently,Life Sciences,1,80,Y
+EMP0601,601,55.0,No,Sales,Sales Executive,8583,3,1,3,No,9,24,2,Single,Travel_Frequently,Medical,1,80,Y
+EMP0602,602,51.0,No,Sales,Manager,13641,2,4,4,No,28,28,4,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0603,603,35.0,No,Research & Development,Manager,12814,4,4,3,No,4,1,4,Single,Travel_Frequently,Life Sciences,1,80,Y
+EMP0604,604,18.0,No,Research & Development,Research Director,15184,4,4,4,Yes,0,26,5,Married,Travel_Rarely,Medical,1,80,Y
+EMP0605,605,18.0,No,Sales,Manager,12241,3,3,4,No,0,3,4,Single,Travel_Rarely,Medical,1,80,Y
+EMP0606,606,19.0,Yes,Research & Development,Manager,11864,2,3,3,Yes,0,20,4,Single,Travel_Rarely,Medical,1,80,Y
+EMP0607,607,19.0,No,Sales,Sales Representative,9806,1,4,2,No,0,3,3,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0608,608,25.0,No,Research & Development,Manager,12342,3,2,3,No,5,3,4,Divorced,Travel_Frequently,Other,1,80,Y
+EMP0609,609,29.0,No,Research & Development,Research Scientist,5891,1,4,3,No,3,27,2,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0610,610,50.0,Yes,Sales,Sales Executive,3608,2,3,3,No,17,29,1,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0611,611,22.0,No,Sales,Sales Representative,9032,4,2,1,No,0,23,3,Married,Travel_Frequently,Marketing,1,80,Y
+EMP0612,612,35.0,No,Sales,Manager,13721,4,4,3,No,15,25,4,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0613,613,33.0,No,Research & Development,Manager,15094,2,3,2,No,0,25,5,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0614,614,35.0,No,Sales,Manager,13046,3,3,4,No,6,7,4,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0615,615,27.0,Yes,Research & Development,Research Scientist,4113,2,4,3,Yes,0,9,1,Married,Travel_Frequently,Technical Degree,1,80,Y
+EMP0616,616,39.0,No,Research & Development,Manufacturing Director,16853,4,3,3,No,6,23,5,Single,Travel_Rarely,Other,1,80,Y
+EMP0617,617,42.0,No,Research & Development,Manager,16111,3,4,2,No,7,11,5,Married,Non-Travel,Medical,1,80,Y
+EMP0618,618,22.0,No,Research & Development,Manufacturing Director,11939,3,3,2,No,2,11,4,Married,Travel_Frequently,Life Sciences,1,80,Y
+EMP0619,619,45.0,No,Sales,Manager,17184,4,3,3,No,3,1,5,Single,Non-Travel,Technical Degree,1,80,Y
+EMP0620,620,44.0,No,Research & Development,Healthcare Representative,9638,3,4,3,No,20,13,3,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0621,621,48.0,No,Human Resources,Human Resources,5485,3,4,3,No,7,22,1,Married,Travel_Rarely,Other,1,80,Y
+EMP0622,622,28.0,No,Sales,Manager,12275,2,4,3,No,5,21,4,Married,Travel_Rarely,Other,1,80,Y
+EMP0623,623,31.0,No,Research & Development,Healthcare Representative,6635,4,4,3,No,3,12,2,Married,Non-Travel,Other,1,80,Y
+EMP0624,624,29.0,No,Sales,Sales Executive,7379,2,4,2,No,5,18,2,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0625,625,60.0,No,Sales,Sales Executive,7533,2,3,2,No,28,22,2,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0626,626,27.0,No,Research & Development,Research Director,15614,4,3,2,No,6,8,5,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0627,627,38.0,Yes,Research & Development,Manufacturing Director,13056,3,3,4,Yes,5,6,4,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0628,628,41.0,No,Research & Development,Laboratory Technician,5017,3,4,2,No,2,26,1,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0629,629,50.0,No,Research & Development,Manager,13497,4,4,3,No,16,2,4,Married,Travel_Rarely,Medical,1,80,Y
+EMP0630,630,52.0,No,Research & Development,Healthcare Representative,6724,3,2,4,Yes,0,3,2,Married,Travel_Rarely,Other,1,80,Y
+EMP0631,631,31.0,Yes,Research & Development,Manufacturing Director,13348,2,3,4,Yes,5,16,4,Divorced,Non-Travel,Medical,1,80,Y
+EMP0632,632,59.0,No,Sales,Manager,17540,3,3,3,Yes,30,16,5,Single,Travel_Rarely,Medical,1,80,Y
+EMP0633,633,45.0,No,Human Resources,Manager,13185,3,1,4,Yes,8,8,4,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0634,634,39.0,No,Research & Development,Healthcare Representative,7099,3,3,4,Yes,2,16,2,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0635,635,58.0,No,Research & Development,Manufacturing Director,13501,3,4,4,No,20,20,4,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0636,636,40.0,Yes,Sales,Sales Executive,6699,2,4,2,No,5,11,2,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0637,637,49.0,No,Sales,Sales Representative,6784,3,1,3,No,21,20,2,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0638,638,44.0,No,Research & Development,Research Scientist,3655,4,3,3,Yes,22,19,1,Single,Non-Travel,Other,1,80,Y
+EMP0639,639,41.0,No,Research & Development,Laboratory Technician,5110,2,3,2,No,13,10,1,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0640,640,43.0,No,Research & Development,Research Director,15504,4,4,4,Yes,6,4,5,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0641,641,22.0,No,Research & Development,Research Director,11609,4,2,2,Yes,2,27,4,Divorced,Non-Travel,Medical,1,80,Y
+EMP0642,642,26.0,Yes,Sales,Sales Representative,6861,2,2,3,Yes,3,10,2,Divorced,Travel_Frequently,Other,1,80,Y
+EMP0643,643,25.0,No,Sales,Sales Executive,3010,2,3,2,Yes,2,4,1,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0644,644,59.0,No,Research & Development,Research Scientist,8322,3,1,4,Yes,30,27,2,Single,Travel_Rarely,Medical,1,80,Y
+EMP0645,645,53.0,No,Research & Development,Research Director,13973,3,3,3,No,9,23,4,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0646,646,51.0,No,Sales,Sales Executive,4744,4,3,3,Yes,28,25,1,Married,Travel_Frequently,Other,1,80,Y
+EMP0647,647,55.0,Yes,Research & Development,Healthcare Representative,7298,2,1,4,No,30,3,2,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0648,648,49.0,No,Sales,Manager,15550,3,2,3,No,6,23,5,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0649,649,58.0,No,Research & Development,Research Scientist,8363,3,3,3,No,22,9,2,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0650,650,32.0,No,Sales,Sales Executive,3228,4,4,4,No,2,1,1,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0651,651,30.0,No,Research & Development,Research Director,12009,3,4,2,Yes,0,20,4,Married,Non-Travel,Marketing,1,80,Y
+EMP0652,652,25.0,No,Human Resources,Manager,15488,3,2,3,No,1,16,5,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0653,653,21.0,Yes,Research & Development,Research Scientist,4085,3,4,4,No,0,9,1,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0654,654,43.0,No,Sales,Manager,12453,3,4,3,No,4,27,4,Single,Non-Travel,Technical Degree,1,80,Y
+EMP0655,655,27.0,Yes,Sales,Sales Executive,2756,1,3,4,Yes,2,24,1,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0656,656,21.0,No,Research & Development,Manufacturing Director,13015,4,2,3,No,0,2,4,Divorced,Travel_Frequently,Life Sciences,1,80,Y
+EMP0657,657,47.0,No,Research & Development,Manufacturing Director,12798,2,4,4,No,22,23,4,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0658,658,60.0,No,Research & Development,Research Scientist,8827,2,1,4,No,32,24,2,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0659,659,48.0,No,Sales,Sales Executive,4733,2,3,3,No,28,24,1,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0660,660,54.0,No,Research & Development,Manager,17800,2,1,3,Yes,19,7,5,Single,Travel_Rarely,Other,1,80,Y
+EMP0661,661,37.0,No,Research & Development,Manufacturing Director,12217,4,4,4,Yes,12,3,4,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0662,662,32.0,Yes,Research & Development,Research Director,12555,3,4,3,Yes,4,27,4,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0663,663,52.0,No,Sales,Sales Representative,8045,3,3,3,Yes,2,3,2,Divorced,Non-Travel,Technical Degree,1,80,Y
+EMP0664,664,35.0,No,Research & Development,Healthcare Representative,7027,2,2,2,No,4,24,2,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0665,665,48.0,No,Sales,Manager,12959,3,3,3,No,13,11,4,Married,Travel_Frequently,Other,1,80,Y
+EMP0666,666,27.0,No,Research & Development,Research Scientist,2802,2,2,1,No,5,18,1,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0667,667,59.0,Yes,Research & Development,Manager,17635,4,1,3,No,34,29,5,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0668,668,59.0,Yes,Research & Development,Research Director,14021,3,4,4,No,2,23,4,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0669,669,35.0,No,Sales,Manager,12450,4,4,3,Yes,13,24,4,Married,Travel_Frequently,Life Sciences,1,80,Y
+EMP0670,670,33.0,Yes,Sales,Sales Executive,7132,2,2,3,Yes,9,18,2,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0671,671,34.0,No,Research & Development,Research Scientist,3615,3,2,3,No,14,16,1,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0672,672,33.0,Yes,Research & Development,Research Scientist,3854,2,3,2,No,5,27,1,Single,Travel_Frequently,Life Sciences,1,80,Y
+EMP0673,673,33.0,No,Research & Development,Manager,15097,3,4,3,Yes,0,29,5,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0674,674,52.0,No,Research & Development,Laboratory Technician,5518,3,2,3,No,23,19,1,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0675,675,45.0,Yes,Research & Development,Research Scientist,3587,3,1,4,No,8,16,1,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0676,676,22.0,No,Research & Development,Laboratory Technician,5580,3,3,2,Yes,0,18,2,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0677,677,52.0,No,Research & Development,Healthcare Representative,10975,3,2,4,No,19,14,3,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0678,678,53.0,No,Research & Development,Manufacturing Director,16933,4,1,4,Yes,24,8,5,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0679,679,44.0,No,Sales,Manager,14080,1,3,2,No,0,14,4,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0680,680,32.0,No,Research & Development,Manufacturing Director,13180,4,4,2,No,7,29,4,Divorced,Travel_Frequently,Other,1,80,Y
+EMP0681,681,31.0,No,Human Resources,Manager,13056,3,2,1,Yes,1,16,4,Single,Non-Travel,Technical Degree,1,80,Y
+EMP0682,682,47.0,Yes,Research & Development,Research Scientist,4448,4,1,2,No,14,4,1,Divorced,Travel_Frequently,Other,1,80,Y
+EMP0683,683,54.0,Yes,Research & Development,Laboratory Technician,4171,4,4,4,No,0,20,1,Single,Travel_Rarely,Medical,1,80,Y
+EMP0684,684,20.0,No,Research & Development,Research Director,14345,2,4,1,No,0,22,5,Single,Travel_Rarely,Other,1,80,Y
+EMP0685,685,24.0,No,Sales,Sales Executive,2680,4,4,3,No,2,12,1,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0686,686,43.0,Yes,Research & Development,Research Scientist,3782,3,3,4,Yes,16,11,1,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0687,687,31.0,No,Sales,Sales Representative,10593,4,2,4,No,3,6,3,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0688,688,32.0,No,Human Resources,Human Resources,4000,2,4,3,No,3,27,1,Single,Travel_Rarely,Other,1,80,Y
+EMP0689,689,60.0,No,Research & Development,Manager,16296,3,2,4,No,29,4,5,Married,Travel_Frequently,Medical,1,80,Y
+EMP0690,690,60.0,No,Research & Development,Healthcare Representative,7311,2,2,3,Yes,30,17,2,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0691,691,58.0,No,Research & Development,Manufacturing Director,17282,4,3,3,Yes,10,5,5,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0692,692,43.0,No,Research & Development,Laboratory Technician,7539,4,3,3,Yes,23,25,2,Single,Travel_Rarely,Medical,1,80,Y
+EMP0693,693,18.0,No,Research & Development,Manufacturing Director,12607,4,4,3,No,0,29,4,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0694,694,35.0,No,Research & Development,Laboratory Technician,3962,4,2,3,No,5,29,1,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0695,695,60.0,No,Research & Development,Manufacturing Director,13754,4,3,3,No,3,13,4,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0696,696,24.0,No,Research & Development,Laboratory Technician,3718,4,4,3,Yes,0,29,1,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0697,697,19.0,No,Research & Development,Research Director,11998,3,3,3,No,0,15,4,Married,Travel_Rarely,Medical,1,80,Y
+EMP0698,698,21.0,No,Research & Development,Manufacturing Director,13149,3,3,2,No,0,20,4,Single,Non-Travel,Other,1,80,Y
+EMP0699,699,34.0,No,Research & Development,Healthcare Representative,7357,1,2,2,No,7,1,2,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0700,700,,No,Research & Development,Healthcare Representative,10155,3,4,4,No,8,1,3,Single,Non-Travel,Human Resources,1,80,Y
+EMP0701,701,39.0,No,Research & Development,Manager,15109,4,4,4,No,6,1,5,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0702,702,53.0,No,Research & Development,Manager,16625,3,4,4,No,23,24,5,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0703,703,25.0,No,Research & Development,Research Scientist,7169,3,2,3,No,2,23,2,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0704,704,29.0,Yes,Research & Development,Healthcare Representative,8874,2,1,3,Yes,5,17,3,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0705,705,55.0,Yes,Research & Development,Research Scientist,5808,1,3,3,No,25,11,1,Single,Travel_Frequently,Human Resources,1,80,Y
+EMP0706,706,26.0,No,Research & Development,Manager,15994,3,3,4,Yes,1,5,5,Married,Travel_Frequently,Life Sciences,1,80,Y
+EMP0707,707,59.0,No,Sales,Sales Representative,7590,3,3,3,No,34,26,2,Single,Travel_Rarely,Other,1,80,Y
+EMP0708,708,37.0,No,Research & Development,Laboratory Technician,4183,2,3,4,Yes,11,7,1,Married,Travel_Rarely,Medical,1,80,Y
+EMP0709,709,31.0,No,Sales,Sales Representative,7486,3,1,1,No,0,12,2,Single,Travel_Frequently,Technical Degree,1,80,Y
+EMP0710,710,20.0,No,Research & Development,Research Director,11315,1,4,3,No,0,13,4,Married,Travel_Frequently,Other,1,80,Y
+EMP0711,711,29.0,No,Sales,Sales Representative,6956,3,3,2,No,4,17,2,Single,Travel_Frequently,Life Sciences,1,80,Y
+EMP0712,712,42.0,No,Research & Development,Healthcare Representative,9730,3,4,3,Yes,16,22,3,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0713,713,31.0,No,Research & Development,Manager,13405,2,3,2,No,5,28,4,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0714,714,20.0,No,Research & Development,Manager,13054,4,2,2,No,0,26,4,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0715,715,48.0,No,Research & Development,Research Director,12861,4,4,3,No,23,6,4,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0716,716,21.0,Yes,Research & Development,Manufacturing Director,14693,2,3,3,Yes,0,23,5,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0717,717,21.0,Yes,Sales,Manager,11227,3,3,3,No,1,23,4,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0718,718,48.0,Yes,Research & Development,Manager,16764,4,1,4,No,24,16,5,Married,Travel_Frequently,Life Sciences,1,80,Y
+EMP0719,719,31.0,No,Research & Development,Research Director,16581,3,4,2,Yes,1,20,5,Single,Travel_Rarely,Other,1,80,Y
+EMP0720,720,52.0,No,Research & Development,Manager,17321,4,4,3,Yes,28,23,5,Divorced,Travel_Frequently,Medical,1,80,Y
+EMP0721,721,51.0,No,Research & Development,Manager,13651,4,2,3,No,25,21,4,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0722,722,55.0,No,Research & Development,Research Scientist,4632,2,1,3,No,35,28,1,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0723,723,60.0,No,Sales,Sales Representative,8891,3,4,4,No,16,3,2,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0724,724,40.0,No,Research & Development,Healthcare Representative,9720,4,1,4,No,14,12,3,Single,Travel_Rarely,Other,1,80,Y
+EMP0725,725,34.0,No,Research & Development,Research Scientist,4138,2,4,4,No,2,1,1,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0726,726,23.0,Yes,Sales,Sales Representative,5899,2,4,3,No,1,27,2,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0727,727,24.0,Yes,Research & Development,Laboratory Technician,2709,3,4,3,No,0,22,1,Married,Non-Travel,Other,1,80,Y
+EMP0728,728,38.0,No,Human Resources,Manager,12264,1,3,3,No,1,8,4,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0729,729,57.0,No,Research & Development,Research Scientist,5837,2,2,2,No,23,28,1,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0730,730,26.0,No,Sales,Sales Executive,3076,2,3,4,No,3,23,1,Single,Travel_Frequently,Life Sciences,1,80,Y
+EMP0731,731,52.0,No,Sales,Sales Representative,10076,3,4,2,No,17,21,3,Married,Travel_Frequently,Human Resources,1,80,Y
+EMP0732,732,42.0,No,Research & Development,Research Scientist,4118,3,4,3,Yes,6,10,1,Married,Non-Travel,Human Resources,1,80,Y
+EMP0733,733,23.0,No,Research & Development,Manager,11683,3,3,3,No,3,24,4,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0734,734,19.0,No,Research & Development,Research Director,16014,4,4,4,No,0,26,5,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0735,735,40.0,Yes,Sales,Sales Representative,9196,4,3,4,No,7,28,3,Married,Travel_Rarely,Medical,1,80,Y
+EMP0736,736,38.0,No,Sales,Manager,13469,3,3,3,No,11,2,4,Single,Travel_Rarely,Medical,1,80,Y
+EMP0737,737,59.0,No,Research & Development,Research Scientist,4854,3,1,4,No,16,28,1,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0738,738,25.0,No,Research & Development,Manager,13274,1,4,3,No,4,26,4,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0739,739,48.0,No,Research & Development,Laboratory Technician,4557,3,4,2,No,0,25,1,Divorced,Non-Travel,Technical Degree,1,80,Y
+EMP0740,740,23.0,No,Research & Development,Healthcare Representative,6449,3,3,4,No,1,24,2,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0741,741,20.0,No,Sales,Manager,12049,4,4,1,No,0,11,4,Divorced,Non-Travel,Human Resources,1,80,Y
+EMP0742,742,59.0,No,Research & Development,Research Scientist,4981,4,4,3,No,11,27,1,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0743,743,45.0,No,Research & Development,Manufacturing Director,15968,2,3,3,Yes,11,16,5,Single,Travel_Frequently,Medical,1,80,Y
+EMP0744,744,45.0,No,Research & Development,Laboratory Technician,5010,3,2,3,Yes,22,15,1,Single,Travel_Frequently,Technical Degree,1,80,Y
+EMP0745,745,37.0,No,Research & Development,Manufacturing Director,16459,2,4,3,No,15,17,5,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0746,746,31.0,No,Research & Development,Manager,14665,3,4,3,No,7,17,5,Married,Travel_Frequently,Technical Degree,1,80,Y
+EMP0747,747,54.0,No,Sales,Sales Executive,7032,4,3,4,No,12,14,2,Single,Travel_Rarely,Medical,1,80,Y
+EMP0748,748,22.0,No,Sales,Sales Representative,6171,1,2,3,No,0,26,2,Married,Travel_Rarely,Medical,1,80,Y
+EMP0749,749,54.0,No,Research & Development,Manufacturing Director,13609,3,1,4,No,26,20,4,Divorced,Travel_Frequently,Medical,1,80,Y
+EMP0750,750,35.0,No,,Research Director,16455,4,2,4,No,14,16,5,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0751,751,54.0,No,Research & Development,Healthcare Representative,10697,3,3,3,No,8,24,3,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0752,752,49.0,Yes,Sales,Sales Executive,4624,2,3,4,Yes,27,21,1,Single,Travel_Frequently,Medical,1,80,Y
+EMP0753,753,25.0,No,Sales,Sales Representative,7096,3,4,1,Yes,1,15,2,Married,Travel_Rarely,Medical,1,80,Y
+EMP0754,754,45.0,No,Sales,Sales Representative,8218,4,3,3,No,17,13,2,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0755,755,56.0,No,Research & Development,Laboratory Technician,5442,4,2,3,No,36,23,1,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0756,756,44.0,No,Research & Development,Healthcare Representative,6475,3,2,4,Yes,9,17,2,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0757,757,40.0,Yes,Research & Development,Research Scientist,4143,4,1,3,Yes,2,2,1,Married,Travel_Frequently,Human Resources,1,80,Y
+EMP0758,758,24.0,No,Research & Development,Research Scientist,5324,4,2,4,No,1,5,2,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0759,759,34.0,No,Research & Development,Research Director,15103,2,2,3,No,14,14,5,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0760,760,43.0,No,Research & Development,Research Director,14077,4,2,3,No,9,25,4,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0761,761,59.0,No,Sales,Sales Executive,4907,4,4,4,No,22,16,1,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0762,762,55.0,Yes,Research & Development,Manager,17436,1,3,3,No,27,10,5,Single,Travel_Frequently,Life Sciences,1,80,Y
+EMP0763,763,34.0,No,Research & Development,Healthcare Representative,7119,3,2,4,Yes,11,27,2,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0764,764,60.0,No,Human Resources,Human Resources,5886,4,3,4,No,37,15,1,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0765,765,48.0,No,Human Resources,Manager,14418,4,2,2,No,1,17,4,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0766,766,56.0,No,Sales,Sales Representative,7759,3,4,2,No,33,23,2,Married,Travel_Rarely,Medical,1,80,Y
+EMP0767,767,28.0,Yes,Research & Development,Manufacturing Director,15089,4,1,3,Yes,6,23,5,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0768,768,40.0,No,Research & Development,Laboratory Technician,4931,1,4,3,No,1,5,1,Single,Travel_Rarely,Other,1,80,Y
+EMP0769,769,22.0,No,Sales,Sales Representative,9743,3,2,3,No,1,1,3,Married,Travel_Frequently,Medical,1,80,Y
+EMP0770,770,32.0,No,Research & Development,Manufacturing Director,11764,1,3,3,No,0,10,4,Married,Non-Travel,Marketing,1,80,Y
+EMP0771,771,20.0,No,Research & Development,Manager,12949,4,2,3,No,0,8,4,Married,Travel_Rarely,Other,1,80,Y
+EMP0772,772,35.0,No,Research & Development,Manager,13159,3,3,2,No,8,4,4,Married,Travel_Rarely,Other,1,80,Y
+EMP0773,773,22.0,No,Sales,Manager,11878,4,3,2,No,2,27,4,Married,Travel_Frequently,Life Sciences,1,80,Y
+EMP0774,774,55.0,No,Research & Development,Healthcare Representative,8304,3,4,3,No,18,14,2,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0775,775,36.0,No,Sales,Sales Representative,7766,4,2,4,No,9,19,2,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0776,776,27.0,No,Research & Development,Research Director,11824,4,3,3,Yes,6,1,4,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0777,777,41.0,Yes,Research & Development,Laboratory Technician,6444,3,4,3,Yes,2,9,2,Single,Travel_Frequently,Human Resources,1,80,Y
+EMP0778,778,44.0,No,Research & Development,Research Director,17174,3,3,3,No,3,24,5,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0779,779,37.0,No,Research & Development,Manager,13478,4,1,4,No,13,15,4,Single,Travel_Frequently,Marketing,1,80,Y
+EMP0780,780,31.0,No,Sales,Manager,15374,2,4,3,Yes,0,8,5,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0781,781,28.0,Yes,Sales,Sales Representative,5545,4,4,3,Yes,5,9,2,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0782,782,54.0,No,Research & Development,Manufacturing Director,14179,3,4,2,No,4,8,4,Single,Non-Travel,Human Resources,1,80,Y
+EMP0783,783,43.0,No,Research & Development,Healthcare Representative,7348,4,3,4,No,17,16,2,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0784,784,25.0,No,Research & Development,Healthcare Representative,8566,4,3,3,No,4,9,3,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0785,785,20.0,No,Research & Development,Healthcare Representative,5929,4,2,3,No,0,23,2,Divorced,Non-Travel,Life Sciences,1,80,Y
+EMP0786,786,28.0,No,Sales,Sales Representative,9434,2,4,3,Yes,7,19,3,Married,Non-Travel,Medical,1,80,Y
+EMP0787,787,53.0,No,Research & Development,Healthcare Representative,7665,4,3,4,Yes,26,8,2,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0788,788,49.0,No,Research & Development,Manager,14169,3,4,3,No,3,1,4,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0789,789,31.0,No,Research & Development,Research Scientist,3664,2,3,1,Yes,7,14,1,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0790,790,24.0,No,Research & Development,Manufacturing Director,12173,3,3,4,No,2,29,4,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0791,791,33.0,No,Research & Development,Laboratory Technician,3876,4,3,4,Yes,12,1,1,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0792,792,32.0,No,Human Resources,Manager,16298,2,3,4,No,2,25,5,Divorced,Non-Travel,Medical,1,80,Y
+EMP0793,793,29.0,Yes,Research & Development,Research Director,15703,3,3,2,No,0,9,5,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0794,794,31.0,No,Research & Development,Manager,11756,2,3,2,Yes,1,28,4,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0795,795,50.0,No,Sales,Sales Representative,6633,3,4,2,No,12,26,2,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0796,796,29.0,Yes,Research & Development,Laboratory Technician,6015,4,1,4,No,8,13,2,Single,Travel_Rarely,Other,1,80,Y
+EMP0797,797,49.0,No,Research & Development,Laboratory Technician,7945,2,1,3,No,5,8,2,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0798,798,39.0,No,Sales,Manager,16377,2,4,3,No,2,16,5,Married,Non-Travel,Technical Degree,1,80,Y
+EMP0799,799,48.0,No,Research & Development,Research Scientist,4651,4,4,3,No,24,13,1,Married,Non-Travel,Other,1,80,Y
+EMP0800,800,,No,Sales,Manager,13241,2,3,3,No,18,15,4,Married,Travel_Rarely,Medical,1,80,Y
+EMP0801,801,27.0,Yes,Sales,Sales Executive,4196,3,3,3,No,5,28,1,Single,Travel_Frequently,Technical Degree,1,80,Y
+EMP0802,802,22.0,Yes,Research & Development,Laboratory Technician,5585,4,4,4,No,1,21,2,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0803,803,41.0,No,Research & Development,Healthcare Representative,7062,4,3,3,No,13,7,2,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0804,804,46.0,No,Sales,Sales Executive,7319,4,3,2,No,3,18,2,Married,Travel_Frequently,Other,1,80,Y
+EMP0805,805,26.0,No,Sales,Manager,15983,4,4,3,No,1,11,5,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0806,806,47.0,No,Research & Development,Manufacturing Director,12457,3,1,1,No,12,23,4,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0807,807,44.0,No,Sales,Sales Executive,7093,3,4,2,No,7,6,2,Single,Travel_Rarely,Other,1,80,Y
+EMP0808,808,43.0,No,Research & Development,Manufacturing Director,15449,3,1,3,No,12,20,5,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0809,809,53.0,No,Research & Development,Manager,14083,3,3,2,Yes,7,27,4,Single,Travel_Rarely,Other,1,80,Y
+EMP0810,810,37.0,No,Research & Development,Manufacturing Director,15839,3,3,4,Yes,3,2,5,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0811,811,59.0,No,Research & Development,Healthcare Representative,7320,4,3,1,No,19,19,2,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0812,812,49.0,No,Research & Development,Research Scientist,6729,3,3,4,Yes,16,18,2,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0813,813,37.0,No,Research & Development,Healthcare Representative,7648,3,2,2,Yes,14,27,2,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0814,814,23.0,No,Sales,Sales Executive,3300,4,3,3,Yes,2,13,1,Married,Travel_Frequently,Human Resources,1,80,Y
+EMP0815,815,45.0,Yes,Research & Development,Laboratory Technician,4798,3,2,3,No,23,20,1,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0816,816,25.0,No,Sales,Sales Executive,2939,4,4,4,No,4,18,1,Married,Travel_Rarely,Other,1,80,Y
+EMP0817,817,45.0,No,Research & Development,Healthcare Representative,6896,4,4,3,No,11,19,2,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0818,818,32.0,No,Research & Development,Research Director,12467,2,3,2,Yes,4,15,4,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0819,819,57.0,No,Research & Development,Laboratory Technician,4084,4,3,2,Yes,30,25,1,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0820,820,53.0,No,Sales,Sales Executive,6930,4,3,2,No,4,20,2,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0821,821,38.0,No,Research & Development,Research Scientist,3071,4,4,4,No,4,20,1,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0822,822,20.0,No,Research & Development,Manager,12977,3,3,3,No,0,1,4,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0823,823,52.0,No,Sales,Sales Executive,4464,3,4,2,No,28,12,1,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0824,824,37.0,No,Sales,Manager,15845,4,3,4,No,1,28,5,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0825,825,28.0,No,Research & Development,Research Scientist,3338,3,4,4,Yes,4,9,1,Married,Travel_Rarely,Medical,1,80,Y
+EMP0826,826,44.0,No,Research & Development,Manager,16172,4,3,3,No,0,22,5,Married,Non-Travel,Technical Degree,1,80,Y
+EMP0827,827,43.0,No,Sales,Sales Executive,7601,3,1,3,Yes,10,6,2,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0828,828,52.0,Yes,Sales,Sales Executive,4105,2,4,4,Yes,29,6,1,Married,Travel_Frequently,Medical,1,80,Y
+EMP0829,829,48.0,No,Sales,Sales Representative,8117,2,4,1,No,10,24,2,Single,Travel_Frequently,Medical,1,80,Y
+EMP0830,830,31.0,No,Human Resources,Human Resources,4117,2,3,2,No,4,18,1,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0831,831,36.0,No,Research & Development,Research Scientist,4057,4,2,3,No,8,25,1,Single,Travel_Rarely,Medical,1,80,Y
+EMP0832,832,43.0,Yes,Research & Development,Laboratory Technician,4466,3,1,4,No,2,5,1,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0833,833,21.0,Yes,Sales,Sales Representative,9916,4,3,3,No,1,14,3,Married,Travel_Frequently,Technical Degree,1,80,Y
+EMP0834,834,50.0,No,Research & Development,Healthcare Representative,10158,3,1,2,No,1,17,3,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0835,835,38.0,No,Research & Development,Research Director,13236,4,4,4,No,17,21,4,Married,Travel_Frequently,Technical Degree,1,80,Y
+EMP0836,836,41.0,No,Research & Development,Research Scientist,6846,2,2,4,Yes,21,11,2,Divorced,Travel_Frequently,Medical,1,80,Y
+EMP0837,837,30.0,No,Research & Development,Healthcare Representative,7363,4,3,2,No,10,6,2,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0838,838,47.0,No,Research & Development,Research Director,15949,4,4,3,No,26,13,5,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0839,839,31.0,No,Sales,Manager,12588,2,4,4,No,5,2,4,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0840,840,58.0,No,Research & Development,Research Director,16086,2,4,3,No,12,22,5,Married,Travel_Rarely,Other,1,80,Y
+EMP0841,841,30.0,No,Research & Development,Manager,15790,3,3,4,Yes,6,19,5,Married,Travel_Rarely,Medical,1,80,Y
+EMP0842,842,36.0,Yes,Research & Development,Research Director,13004,3,3,4,No,0,19,4,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0843,843,60.0,No,Research & Development,Laboratory Technician,7112,3,2,1,Yes,36,3,2,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0844,844,39.0,Yes,Research & Development,Manufacturing Director,15885,1,4,3,No,8,14,5,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0845,845,43.0,No,Research & Development,Manager,13440,3,3,3,No,12,26,4,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0846,846,28.0,No,Research & Development,Research Director,16422,3,4,4,Yes,5,8,5,Single,Travel_Rarely,Medical,1,80,Y
+EMP0847,847,34.0,No,Research & Development,Laboratory Technician,3220,4,4,1,Yes,8,1,1,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0848,848,26.0,No,Research & Development,Manager,11765,3,3,3,No,3,23,4,Married,Travel_Frequently,Marketing,1,80,Y
+EMP0849,849,49.0,No,Research & Development,Manufacturing Director,12964,2,1,4,No,14,13,4,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0850,850,51.0,No,Research & Development,Manager,13204,4,4,2,No,0,12,4,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0851,851,59.0,No,Research & Development,Manager,16429,4,3,3,No,8,6,5,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0852,852,53.0,No,Research & Development,Healthcare Representative,8263,2,3,4,No,33,11,2,Divorced,Travel_Frequently,Other,1,80,Y
+EMP0853,853,46.0,No,Sales,Manager,14036,3,4,3,Yes,19,18,4,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0854,854,25.0,No,Research & Development,Healthcare Representative,9879,3,4,1,No,5,15,3,Single,Travel_Rarely,Other,1,80,Y
+EMP0855,855,58.0,No,Sales,Manager,17070,2,3,3,Yes,27,22,5,Married,Travel_Frequently,Medical,1,80,Y
+EMP0856,856,22.0,No,Research & Development,Manufacturing Director,11448,3,3,4,No,1,24,4,Single,Travel_Rarely,Medical,1,80,Y
+EMP0857,857,27.0,Yes,Sales,Sales Representative,6166,3,3,2,Yes,5,23,2,Divorced,Travel_Frequently,Life Sciences,1,80,Y
+EMP0858,858,24.0,Yes,Research & Development,Healthcare Representative,9407,3,4,3,Yes,4,7,3,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0859,859,25.0,Yes,Research & Development,Laboratory Technician,3177,4,1,4,Yes,4,21,1,Divorced,Travel_Frequently,Technical Degree,1,80,Y
+EMP0860,860,43.0,No,Research & Development,Manufacturing Director,13984,1,3,4,No,2,17,4,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0861,861,42.0,No,Human Resources,Manager,12992,2,1,2,No,0,10,4,Married,Travel_Rarely,Other,1,80,Y
+EMP0862,862,45.0,No,Sales,Sales Executive,5337,3,1,3,Yes,17,25,1,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0863,863,34.0,No,Research & Development,Research Director,15664,2,3,3,No,11,28,5,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0864,864,27.0,No,Research & Development,Manager,12362,3,2,4,No,0,14,4,Single,Non-Travel,Other,1,80,Y
+EMP0865,865,36.0,Yes,Research & Development,Research Scientist,4300,4,2,4,No,4,5,1,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0866,866,32.0,Yes,Sales,Sales Executive,2745,4,3,4,No,8,22,1,Married,Travel_Rarely,Medical,1,80,Y
+EMP0867,867,38.0,No,Sales,Sales Executive,4596,3,4,3,Yes,6,28,1,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0868,868,23.0,No,Research & Development,Manufacturing Director,14928,3,1,2,No,2,2,5,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0869,869,52.0,No,Sales,Sales Representative,10307,4,4,2,No,3,18,3,Married,Travel_Frequently,Marketing,1,80,Y
+EMP0870,870,42.0,No,Research & Development,Manufacturing Director,13773,3,2,2,No,20,18,4,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0871,871,23.0,Yes,Sales,Sales Representative,6113,4,2,2,No,2,7,2,Married,Non-Travel,Medical,1,80,Y
+EMP0872,872,58.0,No,Sales,Manager,16703,2,1,4,No,18,22,5,Single,Travel_Rarely,Medical,1,80,Y
+EMP0873,873,27.0,Yes,Research & Development,Research Scientist,3875,4,3,3,Yes,7,17,1,Married,Non-Travel,Technical Degree,1,80,Y
+EMP0874,874,36.0,No,Sales,Manager,13567,1,3,3,No,2,12,4,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0875,875,30.0,No,Research & Development,Manager,13233,4,3,3,Yes,0,10,4,Divorced,Non-Travel,Medical,1,80,Y
+EMP0876,876,32.0,No,Research & Development,Healthcare Representative,7209,2,2,3,No,12,11,2,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0877,877,35.0,Yes,Research & Development,Healthcare Representative,6048,1,3,3,No,13,18,2,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0878,878,40.0,Yes,Research & Development,Research Director,13223,4,3,2,No,6,2,4,Married,Travel_Rarely,Other,1,80,Y
+EMP0879,879,49.0,No,Research & Development,Manager,17032,4,4,4,No,26,3,5,Divorced,Non-Travel,Medical,1,80,Y
+EMP0880,880,45.0,No,Research & Development,Healthcare Representative,6680,4,4,2,No,1,4,2,Married,Travel_Rarely,Medical,1,80,Y
+EMP0881,881,19.0,Yes,Research & Development,Research Director,11337,2,3,3,Yes,0,23,4,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0882,882,53.0,No,Sales,Sales Representative,10057,3,4,2,No,20,12,3,Married,Travel_Rarely,Other,1,80,Y
+EMP0883,883,21.0,No,Research & Development,Laboratory Technician,6242,4,1,3,Yes,0,9,2,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0884,884,36.0,No,Sales,Sales Executive,3538,2,3,2,No,2,18,1,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0885,885,32.0,No,Research & Development,Manager,15199,2,4,1,No,6,4,5,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0886,886,19.0,Yes,Sales,Manager,11247,4,3,2,Yes,0,26,4,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0887,887,47.0,No,Research & Development,Healthcare Representative,7639,3,3,4,No,1,7,2,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0888,888,32.0,No,Research & Development,Research Scientist,4200,3,4,2,No,3,1,1,Married,Travel_Frequently,Other,1,80,Y
+EMP0889,889,34.0,No,Research & Development,Manager,15156,3,2,2,No,1,27,5,Single,Non-Travel,Life Sciences,1,80,Y
+EMP0890,890,43.0,No,Research & Development,Healthcare Representative,6588,2,2,4,No,12,15,2,Single,Travel_Rarely,Human Resources,1,80,Y
+EMP0891,891,57.0,No,Sales,Manager,13053,3,4,4,No,14,3,4,Married,Travel_Frequently,Marketing,1,80,Y
+EMP0892,892,21.0,No,Research & Development,Healthcare Representative,6292,3,4,2,No,0,28,2,Married,Travel_Rarely,Medical,1,80,Y
+EMP0893,893,27.0,No,Sales,Manager,13426,2,4,3,No,4,5,4,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0894,894,38.0,No,Sales,Sales Executive,7472,4,3,3,No,10,3,2,Married,Non-Travel,Medical,1,80,Y
+EMP0895,895,38.0,Yes,Research & Development,Laboratory Technician,3009,4,2,2,Yes,13,5,1,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0896,896,48.0,No,Sales,Sales Executive,3798,3,3,4,No,10,15,1,Married,Travel_Rarely,Other,1,80,Y
+EMP0897,897,40.0,No,Research & Development,Healthcare Representative,7325,3,3,1,Yes,15,15,2,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0898,898,29.0,No,Sales,Sales Representative,7082,3,4,3,Yes,2,9,2,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0899,899,41.0,No,Human Resources,Human Resources,4743,2,3,3,Yes,15,4,1,Single,Travel_Rarely,Other,1,80,Y
+EMP0900,900,,No,,Manager,11911,3,3,4,No,5,27,4,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0901,901,29.0,No,Sales,Sales Representative,6253,4,2,3,No,7,3,2,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0902,902,23.0,No,Sales,Manager,12958,4,1,3,No,2,17,4,Divorced,Travel_Frequently,Life Sciences,1,80,Y
+EMP0903,903,54.0,No,Research & Development,Manufacturing Director,14463,2,2,4,Yes,18,28,4,Single,Travel_Frequently,Marketing,1,80,Y
+EMP0904,904,38.0,Yes,Research & Development,Research Director,15304,4,4,3,Yes,0,25,5,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0905,905,25.0,Yes,Research & Development,Healthcare Representative,6275,4,4,3,Yes,5,16,2,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0906,906,24.0,Yes,Research & Development,Manufacturing Director,11674,1,2,4,Yes,1,19,4,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0907,907,56.0,Yes,Research & Development,Laboratory Technician,4753,2,4,3,Yes,17,23,1,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0908,908,58.0,No,Research & Development,Laboratory Technician,4031,1,4,3,No,24,10,1,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0909,909,25.0,Yes,Research & Development,Laboratory Technician,2710,4,3,3,No,0,8,1,Single,Travel_Rarely,Medical,1,80,Y
+EMP0910,910,54.0,No,Research & Development,Laboratory Technician,4750,2,4,1,No,0,16,1,Single,Travel_Rarely,Other,1,80,Y
+EMP0911,911,43.0,No,Research & Development,Manufacturing Director,14228,3,3,2,No,11,11,4,Divorced,Non-Travel,Technical Degree,1,80,Y
+EMP0912,912,47.0,No,Sales,Sales Executive,7154,2,4,3,No,27,28,2,Divorced,Non-Travel,Marketing,1,80,Y
+EMP0913,913,59.0,No,Research & Development,Manufacturing Director,13896,4,1,3,Yes,25,8,4,Married,Travel_Rarely,Medical,1,80,Y
+EMP0914,914,45.0,No,Sales,Sales Executive,5048,3,2,2,No,16,10,1,Married,Travel_Rarely,Medical,1,80,Y
+EMP0915,915,41.0,No,Research & Development,Research Scientist,6820,4,3,3,No,12,29,2,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0916,916,43.0,No,Sales,Sales Executive,4394,4,3,4,Yes,14,5,1,Single,Travel_Rarely,Medical,1,80,Y
+EMP0917,917,58.0,No,Research & Development,Research Director,17253,1,1,3,No,6,9,5,Divorced,Travel_Frequently,Marketing,1,80,Y
+EMP0918,918,32.0,No,Sales,Sales Executive,6007,3,1,3,No,10,4,2,Single,Travel_Rarely,Other,1,80,Y
+EMP0919,919,58.0,No,Human Resources,Manager,17856,3,3,4,No,36,27,5,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0920,920,34.0,No,Research & Development,Manufacturing Director,15400,4,3,4,Yes,6,7,5,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0921,921,37.0,No,Research & Development,Healthcare Representative,9684,2,3,3,No,16,21,3,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0922,922,28.0,No,Research & Development,Manufacturing Director,12692,3,4,2,No,6,28,4,Single,Travel_Frequently,Human Resources,1,80,Y
+EMP0923,923,45.0,No,Research & Development,Manager,13724,4,3,2,No,19,29,4,Single,Travel_Rarely,Medical,1,80,Y
+EMP0924,924,38.0,No,Sales,Sales Representative,7565,1,3,2,No,0,17,2,Divorced,Travel_Rarely,Marketing,1,80,Y
+EMP0925,925,49.0,No,Research & Development,Research Director,13550,3,3,1,No,22,19,4,Married,Travel_Rarely,Other,1,80,Y
+EMP0926,926,53.0,No,Sales,Sales Executive,6977,4,3,4,No,17,26,2,Divorced,Travel_Frequently,Human Resources,1,80,Y
+EMP0927,927,34.0,No,Human Resources,Manager,13764,2,3,4,No,1,7,4,Divorced,Travel_Frequently,Technical Degree,1,80,Y
+EMP0928,928,27.0,No,Research & Development,Healthcare Representative,5883,3,1,2,No,6,24,2,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0929,929,26.0,Yes,Research & Development,Laboratory Technician,3251,2,4,3,Yes,1,22,1,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0930,930,32.0,No,Sales,Sales Representative,6410,4,3,1,No,9,25,2,Married,Travel_Rarely,Other,1,80,Y
+EMP0931,931,52.0,No,Research & Development,Research Director,13378,4,3,3,No,26,24,4,Single,Travel_Frequently,Other,1,80,Y
+EMP0932,932,22.0,No,Sales,Manager,12464,4,2,4,Yes,0,11,4,Married,Travel_Frequently,Marketing,1,80,Y
+EMP0933,933,26.0,Yes,Research & Development,Research Director,12197,3,4,2,Yes,0,3,4,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0934,934,49.0,Yes,Research & Development,Research Scientist,3969,4,3,3,No,17,1,1,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0935,935,28.0,Yes,Sales,Sales Representative,6983,3,4,4,Yes,7,22,2,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0936,936,56.0,No,Research & Development,Research Scientist,5302,2,3,3,No,28,4,1,Married,Travel_Rarely,Other,1,80,Y
+EMP0937,937,44.0,Yes,Research & Development,Healthcare Representative,11240,4,4,2,Yes,5,19,3,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0938,938,30.0,No,Research & Development,Research Scientist,7313,3,2,2,No,7,25,2,Married,Travel_Frequently,Other,1,80,Y
+EMP0939,939,47.0,Yes,Research & Development,Manager,15807,1,4,3,No,24,5,5,Married,Travel_Frequently,Other,1,80,Y
+EMP0940,940,46.0,No,Research & Development,Healthcare Representative,6682,1,2,3,Yes,22,15,2,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0941,941,40.0,Yes,Research & Development,Laboratory Technician,7780,3,3,3,Yes,1,2,2,Single,Travel_Frequently,Other,1,80,Y
+EMP0942,942,45.0,No,Research & Development,Laboratory Technician,4554,3,2,4,Yes,5,11,1,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0943,943,38.0,No,Sales,Manager,15465,4,4,4,No,18,17,5,Married,Non-Travel,Life Sciences,1,80,Y
+EMP0944,944,34.0,No,Research & Development,Laboratory Technician,4310,2,3,4,No,0,1,1,Single,Travel_Frequently,Life Sciences,1,80,Y
+EMP0945,945,23.0,Yes,Sales,Sales Executive,2612,3,2,3,No,0,18,1,Divorced,Travel_Rarely,Technical Degree,1,80,Y
+EMP0946,946,22.0,No,Sales,Sales Representative,5503,1,4,2,Yes,0,26,2,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0947,947,37.0,No,Sales,Sales Executive,4081,4,3,3,No,12,17,1,Married,Travel_Frequently,Life Sciences,1,80,Y
+EMP0948,948,50.0,No,Sales,Manager,13369,2,3,2,No,22,14,4,Married,Travel_Rarely,Other,1,80,Y
+EMP0949,949,46.0,No,Sales,Manager,12778,3,4,3,No,22,2,4,Single,Travel_Rarely,Other,1,80,Y
+EMP0950,950,53.0,No,Research & Development,Healthcare Representative,8321,4,2,4,Yes,6,14,2,Divorced,Travel_Rarely,Human Resources,1,80,Y
+EMP0951,951,59.0,No,Human Resources,Manager,14739,4,3,4,Yes,39,8,4,Single,Travel_Frequently,Medical,1,80,Y
+EMP0952,952,57.0,No,Research & Development,Manufacturing Director,16582,4,2,4,No,14,18,5,Married,Travel_Rarely,Other,1,80,Y
+EMP0953,953,42.0,No,Sales,Sales Executive,4767,4,4,2,Yes,22,29,1,Single,Travel_Rarely,Medical,1,80,Y
+EMP0954,954,20.0,Yes,Research & Development,Laboratory Technician,3916,2,2,4,Yes,0,2,1,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0955,955,21.0,No,Research & Development,Manufacturing Director,14310,2,2,3,No,0,24,5,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0956,956,30.0,No,Research & Development,Healthcare Representative,6886,2,1,4,No,9,7,2,Divorced,Non-Travel,Marketing,1,80,Y
+EMP0957,957,54.0,No,Research & Development,Research Director,16460,4,4,3,Yes,26,5,5,Divorced,Travel_Frequently,Technical Degree,1,80,Y
+EMP0958,958,40.0,No,Research & Development,Research Director,16089,4,3,3,No,17,3,5,Single,Travel_Frequently,Life Sciences,1,80,Y
+EMP0959,959,30.0,No,Research & Development,Manager,15665,4,4,4,Yes,10,1,5,Single,Travel_Frequently,Other,1,80,Y
+EMP0960,960,58.0,No,Research & Development,Manager,14639,4,4,2,Yes,34,21,4,Divorced,Travel_Frequently,Medical,1,80,Y
+EMP0961,961,46.0,No,Research & Development,Laboratory Technician,3724,4,3,2,No,23,12,1,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0962,962,19.0,Yes,Sales,Sales Executive,2444,3,3,1,No,0,21,1,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0963,963,44.0,Yes,Research & Development,Manager,12770,2,2,4,No,4,11,4,Divorced,Non-Travel,Other,1,80,Y
+EMP0964,964,24.0,No,Research & Development,Laboratory Technician,6220,3,4,3,No,1,3,2,Single,Travel_Rarely,Life Sciences,1,80,Y
+EMP0965,965,22.0,Yes,Sales,Sales Executive,6629,4,2,4,Yes,0,23,2,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0966,966,57.0,No,Sales,Manager,16953,3,1,4,No,10,22,5,Married,Travel_Rarely,Marketing,1,80,Y
+EMP0967,967,18.0,No,Human Resources,Human Resources,5431,2,4,4,Yes,0,7,2,Single,Travel_Rarely,Medical,1,80,Y
+EMP0968,968,31.0,No,Sales,Manager,13169,3,2,2,No,2,7,4,Married,Travel_Frequently,Human Resources,1,80,Y
+EMP0969,969,28.0,No,Research & Development,Healthcare Representative,6177,3,2,2,Yes,2,19,2,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0970,970,55.0,No,Research & Development,Research Director,14768,3,2,3,No,23,18,4,Single,Travel_Frequently,Life Sciences,1,80,Y
+EMP0971,971,24.0,No,Research & Development,Research Director,11557,4,1,1,No,4,14,4,Single,Travel_Rarely,Other,1,80,Y
+EMP0972,972,59.0,No,Sales,Sales Representative,10246,2,4,4,No,20,18,3,Married,Non-Travel,Technical Degree,1,80,Y
+EMP0973,973,32.0,No,Sales,Sales Representative,6040,4,4,4,No,6,22,2,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0974,974,44.0,No,Research & Development,Research Director,16185,2,4,2,No,17,3,5,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0975,975,41.0,No,Research & Development,Laboratory Technician,3334,2,1,2,No,9,13,1,Married,Travel_Frequently,Life Sciences,1,80,Y
+EMP0976,976,27.0,Yes,Research & Development,Laboratory Technician,3922,3,2,4,No,0,6,1,Single,Non-Travel,Life Sciences,1,80,Y
+EMP0977,977,44.0,No,Research & Development,Healthcare Representative,7266,4,4,3,No,6,3,2,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0978,978,33.0,No,Research & Development,Healthcare Representative,6747,2,1,3,No,8,26,2,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0979,979,18.0,No,Research & Development,Healthcare Representative,9749,3,3,1,No,0,29,3,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0980,980,24.0,No,Research & Development,Research Director,15564,4,4,4,No,4,13,5,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0981,981,46.0,No,Sales,Sales Executive,4670,4,4,4,No,16,7,1,Married,Non-Travel,Human Resources,1,80,Y
+EMP0982,982,26.0,No,Research & Development,Research Director,12086,3,3,3,Yes,5,18,4,Married,Travel_Rarely,Life Sciences,1,80,Y
+EMP0983,983,25.0,No,Research & Development,Research Scientist,6926,3,4,2,Yes,4,11,2,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP0984,984,19.0,Yes,Human Resources,Manager,14065,4,4,2,Yes,0,6,5,Divorced,Travel_Rarely,Life Sciences,1,80,Y
+EMP0985,985,20.0,No,Sales,Manager,12793,4,3,3,No,0,23,4,Single,Non-Travel,Technical Degree,1,80,Y
+EMP0986,986,27.0,No,Research & Development,Healthcare Representative,9933,1,2,4,No,5,22,3,Married,Travel_Frequently,Medical,1,80,Y
+EMP0987,987,60.0,No,Research & Development,Research Director,16763,3,4,3,Yes,34,4,5,Married,Non-Travel,Technical Degree,1,80,Y
+EMP0988,988,27.0,No,Sales,Sales Representative,5548,4,3,3,No,1,3,2,Divorced,Travel_Rarely,Medical,1,80,Y
+EMP0989,989,36.0,No,Human Resources,Human Resources,6715,3,2,3,No,8,4,2,Single,Travel_Rarely,Other,1,80,Y
+EMP0990,990,24.0,No,Research & Development,Research Director,11699,2,3,2,Yes,1,25,4,Married,Travel_Rarely,Other,1,80,Y
+EMP0991,991,25.0,Yes,Sales,Sales Representative,6716,4,2,3,No,1,22,2,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0992,992,56.0,No,Sales,Manager,13532,3,4,4,No,32,27,4,Single,Travel_Rarely,Technical Degree,1,80,Y
+EMP0993,993,28.0,No,Sales,Sales Representative,6365,3,2,4,No,8,8,2,Married,Travel_Rarely,Medical,1,80,Y
+EMP0994,994,37.0,No,Research & Development,Healthcare Representative,6933,4,3,4,No,4,29,2,Single,Travel_Rarely,Marketing,1,80,Y
+EMP0995,995,48.0,No,Sales,Manager,16288,4,3,3,No,5,2,5,Single,Travel_Frequently,Life Sciences,1,80,Y
+EMP0996,996,25.0,No,Research & Development,Manufacturing Director,16294,4,2,3,No,0,5,5,Married,Travel_Rarely,Human Resources,1,80,Y
+EMP0997,997,18.0,Yes,Research & Development,Laboratory Technician,6787,2,3,3,Yes,0,20,2,Divorced,Travel_Frequently,Technical Degree,1,80,Y
+EMP0998,998,29.0,No,Research & Development,Manufacturing Director,11583,3,4,3,No,4,25,4,Divorced,Travel_Rarely,Other,1,80,Y
+EMP0999,999,50.0,Yes,Research & Development,Research Director,15687,2,1,3,Yes,3,16,5,Married,Travel_Rarely,Technical Degree,1,80,Y
+EMP1000,1000,,No,Research & Development,Manager,11565,2,3,4,Yes,7,18,4,Married,Travel_Frequently,Technical Degree,1,80,Y
